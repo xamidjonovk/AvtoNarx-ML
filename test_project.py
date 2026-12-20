@@ -1,0 +1,119 @@
+"""Run with .venv/bin/python -m unittest -v."""
+
+import unittest
+from hashlib import sha256
+
+import numpy as np
+import pandas as pd
+from fastapi import HTTPException
+from pydantic import ValidationError
+
+from backend.features import (
+    ART,
+    CAT,
+    DATA,
+    FEATURES,
+    ROOT,
+    TARGET,
+    clean,
+    cross_fit,
+    groups,
+    predict,
+)
+from backend.main import Vehicle, cfg, estimate, metrics, model
+from train import scores
+
+
+class ProjectTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.parts = [
+            pd.read_csv(DATA / f"{n}.csv", dtype={c: "string" for c in CAT})
+            for n in ("train", "test", "validation")
+        ]
+
+    def test_original_and_cleaning(self):
+        file = ROOT / "olx_clean.csv"
+        self.assertEqual(
+            sha256(file.read_bytes()).hexdigest(), metrics["audit"]["sha256"]
+        )
+        raw = pd.read_csv(file, dtype={c: "string" for c in CAT})
+        df, audit = clean(raw)
+        self.assertEqual(audit["retained"], sum(map(len, self.parts)))
+        self.assertTrue(df.loc[df.fuel_type.eq("Electric"), "engine_l"].eq(0).all())
+        self.assertFalse(((df.fuel_type != "Electric") & (df.engine_l == 0)).any())
+        self.assertFalse(df.duplicated().any())
+        self.assertTrue(df.price_usd.gt(0).all())
+
+    def test_split_and_profile_isolation(self):
+        self.assertEqual([len(p) for p in self.parts], [43949, 12557, 6278])
+        ids = [set(groups(p)) for p in self.parts]
+        self.assertEqual(sum(map(len, ids)), len(set.union(*ids)))
+
+    def test_own_price_is_excluded(self):
+        part = self.parts[0].iloc[:1500].copy()
+        before = cross_fit(part)
+        part.loc[0, TARGET] *= 10
+        after = cross_fit(part)
+        pd.testing.assert_series_equal(before.iloc[0], after.iloc[0])
+
+    def test_model_round_trip(self):
+        test = self.parts[1]
+        prices = predict(model, cfg, test[FEATURES])
+        results = pd.read_csv(ART / "test_predictions.csv")
+        np.testing.assert_allclose(prices, results.predicted_usd, atol=0.0051)
+        self.assertAlmostEqual(
+            scores(test[TARGET], prices)["mae"], metrics["test"]["mae"], places=3
+        )
+        self.assertTrue(
+            (results.lower_usd < prices).all() and (results.upper_usd > prices).all()
+        )
+
+    def test_manual_entry_and_inference(self):
+        from unittest.mock import patch
+        from backend import main
+
+        row = self.parts[0].query("model=='Malibu'").dropna().iloc[0]
+        car = row[FEATURES].to_dict()
+        with patch.object(main, "predict", wraps=main.predict) as fn:
+            known = estimate(
+                Vehicle(
+                    **dict(car, brand="  chevrolet ", model="malibu", allow_unseen=True)
+                )
+            )
+            new = estimate(
+                Vehicle(
+                    **dict(car, brand="NewBrand", model="NewName", allow_unseen=True)
+                )
+            )
+            self.assertEqual(fn.call_count, 2)
+        self.assertTrue(known["known"])
+        self.assertFalse(new["known"])
+        self.assertTrue(new["price"] > 0 and new["notes"] and new["low"] is None)
+        self.assertEqual(new["n"], 0)
+        self.assertEqual(new["method"], "XGBoost")
+
+    def test_diagnostics(self):
+        self.assertEqual(
+            metrics["named"]["n"] + metrics["unnamed"]["n"], metrics["test"]["n"]
+        )
+        self.assertEqual(sum(map(len, model)), 9)
+
+    def test_web_examples(self):
+        tr = self.parts[0]
+        for fuel in ("Electric", "Petrol", "Gas-Petrol", "Hybrid", "Diesel"):
+            row = tr[tr.fuel_type.eq(fuel)].dropna().iloc[0]
+            payload = row[FEATURES].to_dict()
+            response = estimate(Vehicle(**payload))
+            self.assertTrue(0 < response["low"] < response["price"] < response["high"])
+            self.assertEqual(sum(x["n"] for x in response["years"]), response["n"])
+        with self.assertRaises(ValidationError):
+            Vehicle(**dict(payload, mileage_km=-5))
+        with self.assertRaises(HTTPException):
+            estimate(Vehicle(**dict(payload, model="INVALID")))
+        with self.assertRaises(HTTPException):
+            estimate(Vehicle(**dict(payload, fuel_type="Electric", engine_l=2)))
+
+
+if __name__ == "__main__":
+    unittest.main()
