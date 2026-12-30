@@ -43,7 +43,8 @@ export function Market({vehicle,data,ready}){
   return <section className="panel market">
     <div className="row"><h2><ChartSpline/>Bozor narxlari</h2>
     <div className="switch">{['Yil bo‘yicha','Masofa bo‘yicha'].map((s,i)=><button aria-pressed={byYear===(i===0)} key={s} onClick={()=>setYear(!i)}>{s}</button>)}</div></div>
-    <p>{vehicle.brand} {vehicle.model} · {number(data.n)} ta e’lon asosida</p>
+    {data.market&&<p><strong>{data.market.count} ta o‘xshash e’lonning vaznli medianasi · {money(data.market.median)}</strong></p>}
+    <p>{vehicle.brand} {vehicle.model} · {number(data.n)} ta e’lon · {data.market ? 'Toshkent, OLX · '+data.market.as_of : 'Asosiy trening to‘plami'}</p>
     {rows.length?<Plot ready={ready} traces={traces} layout={{
       hovermode:'closest',hoverdistance:40,
       xaxis:{tickvals:ticks,ticktext:ticks.map(format),range:[Math.min(...xs)-(byYear?.3:7000),Math.max(...xs)+(byYear?.3:7000)]},
@@ -59,6 +60,11 @@ export function Analysis({ready}){
   if(!m)return <div role="status">{problem?'Natijalar yuklanmadi. Sahifani yangilang.':'Natijalar yuklanmoqda…'}</div>;
   const t=m.test;
   return <div className="analytics">
+    {m.market&&<section className="panel">
+      <h2>Toshkent · OLX · {m.market.as_of}</h2>
+      <p>{m.market.total} ta e’lon bilan yangilandi. {m.market.updated.n} ta alohida test e’lonida o‘rtacha mutlaq xato {money(m.market.baseline.mae)} dan {money(m.market.updated.mae)} ga, o‘rtacha foiz xatosi {m.market.baseline.mape.toFixed(1)}% dan {m.market.updated.mape.toFixed(1)}% ga o‘zgardi.</p>
+      <p>Mahalliy baho {m.market.matched_updated.n} ta test e’lonida qo‘llandi. Qolganlarida asosiy model saqlandi. Quyidagi grafiklar asosiy modelga tegishli.</p>
+    </section>}
     <div className="cards">{[['O‘rtacha mutlaq xato',money(t.mae),'MAE'],['Median mutlaq xato',money(t.median),'MedAE'],['O‘rtacha kvadratik xato ildizi',money(t.rmse),'RMSE'],['Determinatsiya koeffitsiyenti',t.r2.toFixed(3),'R²']].map(([name,v,unit])=><div className="panel" key={name}><span>{unit} · Test</span><strong>{v}</strong><p>{name}</p></div>)}</div>
     <section className="panel"><div className="row"><h2>Model natijalari</h2><a href="/api/results" className="outline" download><Download size={16}/>Test CSV</a></div>
       <div className="scroll"><table><thead><tr>{['To‘plam','E’lonlar','MAE','RMSE','R²','MAPE','±20% ichida'].map(c=><th key={c}>{c}</th>)}</tr></thead>

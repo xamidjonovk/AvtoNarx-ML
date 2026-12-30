@@ -1,0 +1,429 @@
+olx_id,listed,brand,model,year,mileage_km,engine_l,owners,condition,body_type,color,transmission,fuel_type,region,price_usd
+4jyjs,2026-12-01,Chevrolet,Spark,2020,84000,1.0,1,Excellent,Hatchback,White,Automatic,Petrol,Tashkent,8300
+4rdx2,2026-12-01,Chevrolet,Malibu,2020,51000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,24700
+4vdER,2026-12-01,Chevrolet,Malibu,2022,95000,2.5,1,Good,Sedan,White,Automatic,Petrol,Tashkent,22000
+4x0AF,2026-12-01,Chevrolet,Malibu,2022,134000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,20900
+4x0Pb,2026-12-01,Chevrolet,Damas,2023,12000,0.8,1,Excellent,Minivan,White,Manual,Petrol,Tashkent,6500
+4x14U,2026-12-01,Chevrolet,Spark,2017,145000,1.25,2,Good,Hatchback,White,Automatic,Gas-Petrol,Tashkent,6000
+4x1Aj,2026-12-01,Chevrolet,Malibu,2021,57000,2.0,2,Good,Sedan,Black,Automatic,Gas-Petrol,Tashkent,21800
+3iFEd,2026-12-02,Chevrolet,Malibu,2020,50000,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,25000
+4wyrc,2026-12-02,Chevrolet,Damas,2023,15500,0.8,1,Excellent,Minivan,White,Manual,Petrol,Tashkent,5800
+4x3CO,2026-12-02,Chevrolet,Nexia,2022,147000,1.5,2,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,8400
+4x46w,2026-12-02,Chevrolet,Nexia,2019,117000,1.6,1,Excellent,Sedan,Light Blue,Automatic,Petrol,Tashkent,7100
+4x4s6,2026-12-02,Chevrolet,Spark,2016,84000,1.25,1,Excellent,Hatchback,White,Automatic,Petrol,Tashkent,6500
+4x4xu,2026-12-02,Chevrolet,Malibu,2021,86000,2.0,,Excellent,Sedan,White,Automatic,Petrol,Tashkent,21500
+3p0Sg,2026-12-03,Chevrolet,Lacetti / Gentra,2020,102000,1.5,1,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,14500
+4pQIS,2026-12-03,Chevrolet,Tracker,2023,25000,1.2,1,Excellent,Crossover,Black,Automatic,Gas-Petrol,Tashkent,14000
+4rrAd,2026-12-03,Chevrolet,Lacetti / Gentra,2019,52000,1.5,1,Excellent,Sedan,Cherry,Automatic,Petrol,Tashkent,9300
+4uaO6,2026-12-03,Chevrolet,Tracker,2019,58000,1.8,2,Good,Crossover,Cherry,Automatic,Petrol,Tashkent,11800
+4wBHm,2026-12-03,Chevrolet,Nexia,2019,249000,1.5,1,Excellent,Sedan,Black,Automatic,Gas-Petrol,Tashkent,7500
+4x5Hg,2026-12-03,Chevrolet,Spark,2013,308000,1.2,2,Average,Hatchback,White,Manual,Petrol,Tashkent,4100
+4x7MU,2026-12-03,Chevrolet,Malibu,2025,9000,2.0,1,Good,Sedan,Black,Automatic,Petrol,Tashkent,33000
+4x7Py,2026-12-03,Chevrolet,Malibu,2023,40000,2.0,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,23500
+4x8iz,2026-12-03,Chevrolet,Cobalt,2020,259000,1.5,1,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,7200
+3D1xx,2026-12-05,Chevrolet,Nexia,2019,99000,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,9000
+3NZR1,2026-12-05,Chevrolet,Lacetti / Gentra,2020,50500,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,12600
+4hZOZ,2026-12-05,Chevrolet,Nexia,2019,95000,1.5,2,Good,Sedan,White,Automatic,Gas-Petrol,Tashkent,8300
+4lqM9,2026-12-05,Chevrolet,Spark,2021,115000,1.25,2,Good,Hatchback,White,Manual,Petrol,Tashkent,7400
+4mYwj,2026-12-05,Chevrolet,Nexia,2020,103000,1.5,3,Good,Sedan,Asphalt,Manual,Gas-Petrol,Tashkent,7300
+4pXwk,2026-12-05,Chevrolet,Malibu,2022,36600,2.0,,Good,Sedan,White,Automatic,Petrol,Tashkent,29500
+4sPFN,2026-12-05,Chevrolet,Tracker,2024,49000,1.2,2,Excellent,Crossover,Black,Automatic,Gas-Petrol,Tashkent,16300
+4tFAL,2026-12-05,Chevrolet,Lacetti / Gentra,2020,137000,1.5,,Good,Sedan,Asphalt,Automatic,Gas-Petrol,Tashkent,7700
+4uhHH,2026-12-05,Chevrolet,Malibu,2023,65000,2.0,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,24500
+4wKiq,2026-12-05,Chevrolet,Nexia,2011,272500,1.6,2,Good,Sedan,White,Manual,Gas-Petrol,Tashkent,3800
+4x8uI,2026-12-05,Chevrolet,Malibu,2020,61000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,20000
+4xesU,2026-12-05,Chevrolet,Cobalt,2024,24000,1.5,1,Excellent,Sedan,Asphalt,Automatic,Petrol,Tashkent,10050
+3wAMU,2026-12-06,Chevrolet,Damas,2023,20000,0.8,1,Excellent,Minivan,White,Manual,Petrol,Tashkent,9500
+4dHcl,2026-12-06,Chevrolet,Spark,2019,88000,1.25,1,Good,Hatchback,White,Manual,Gas-Petrol,Tashkent,5200
+4r66E,2026-12-06,Chevrolet,Cobalt,2023,38000,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,9400
+4sTQV,2026-12-06,Chevrolet,Malibu,2022,27950,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,33000
+4wL66,2026-12-06,Chevrolet,Cobalt,2014,205000,1.5,1,Good,Sedan,White,Automatic,Gas-Petrol,Tashkent,7800
+4wvH8,2026-12-06,Chevrolet,Cobalt,2023,118000,1.5,2,Excellent,Sedan,Blue,Automatic,Gas-Petrol,Tashkent,9700
+4xfV4,2026-12-06,Chevrolet,Cobalt,2025,14000,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,10000
+4xgQ8,2026-12-06,Chevrolet,Malibu,2022,51800,2.0,2,Excellent,Sedan,Silver,Automatic,Petrol,Tashkent,23000
+4xgeP,2026-12-06,Chevrolet,Malibu,2021,75000,2.0,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,23000
+4xguM,2026-12-06,Chevrolet,Lacetti / Gentra,2019,170000,1.5,1,Good,Sedan,White,Automatic,Gas-Petrol,Tashkent,8000
+42XX8,2026-12-07,Chevrolet,Lacetti / Gentra,2022,22000,1.8,1,Excellent,Sedan,White,Manual,Petrol,Tashkent,13000
+4pSld,2026-12-07,Chevrolet,Lacetti / Gentra,2020,101000,1.5,1,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,9600
+4q3rO,2026-12-07,Chevrolet,Tracker,2023,29000,1.2,1,Excellent,Crossover,White,Automatic,Petrol,Tashkent,15000
+4rZx0,2026-12-07,Chevrolet,Tracker,2023,32750,1.2,1,Good,Crossover,Black,Automatic,Petrol,Tashkent,13900
+4sWc8,2026-12-07,Chevrolet,Damas,2023,32300,0.8,1,Excellent,Minivan,White,Manual,Petrol,Tashkent,5500
+4t5m0,2026-12-07,Chevrolet,Nexia,2015,216000,1.6,2,Good,Sedan,Asphalt,Manual,Gas-Petrol,Tashkent,5000
+4w4xA,2026-12-07,Chevrolet,Malibu,2020,58000,2.0,,Excellent,Sedan,White,Automatic,Petrol,Tashkent,20200
+4wPth,2026-12-07,Chevrolet,Spark,2019,98700,1.25,2,Excellent,Hatchback,White,Manual,Petrol,Tashkent,5950
+4x10C,2026-12-07,Chevrolet,Tracker,2023,14800,1.3,1,Excellent,Crossover,Black,Automatic,Petrol,Tashkent,14000
+4xcFM,2026-12-07,Chevrolet,Lacetti / Gentra,2019,185500,1.5,2,Good,Sedan,White,Automatic,Gas-Petrol,Tashkent,8500
+4xid9,2026-12-07,Chevrolet,Malibu,2022,31000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,29000
+4xjBu,2026-12-07,Chevrolet,Malibu,2020,110000,2.0,2,Good,Sedan,Black,Automatic,Petrol,Tashkent,22500
+4xjgV,2026-12-07,Chevrolet,Cobalt,2024,78000,1.5,1,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,9000
+4xjwH,2026-12-07,Chevrolet,Malibu,2020,51170,2.0,,Good,Sedan,White,Automatic,Petrol,Tashkent,19500
+4xkhD,2026-12-07,Chevrolet,Malibu,2022,53000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,25199
+4wLLY,2026-12-08,Chevrolet,Nexia,2022,33000,1.5,1,Excellent,Sedan,Asphalt,Automatic,Petrol,Tashkent,8600
+4xmjz,2026-12-08,Chevrolet,Cobalt,2023,88000,1.5,,Good,Sedan,Black,Automatic,Gas-Petrol,Tashkent,8700
+4utWQ,2026-12-09,Chevrolet,Tracker,2025,300,1.3,1,Excellent,Crossover,Black,Automatic,Petrol,Tashkent,19000
+4x8mc,2026-12-09,Chevrolet,Malibu,2022,51000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,32000
+4xqQy,2026-12-09,Chevrolet,Malibu,2020,140000,2.0,1,Good,Sedan,Black,Automatic,Petrol,Tashkent,19000
+4xrfQ,2026-12-09,Chevrolet,Malibu,2023,37000,2.0,2,Good,Sedan,Black,Automatic,Petrol,Tashkent,27500
+4oHKE,2026-12-10,Chevrolet,Lacetti / Gentra,2019,129000,1.5,1,Excellent,Sedan,Asphalt,Automatic,Petrol,Tashkent,9800
+4t4XP,2026-12-10,Chevrolet,Spark,2016,60000,1.2,1,Excellent,Hatchback,White,Manual,Petrol,Tashkent,6000
+4tX8d,2026-12-10,Chevrolet,Malibu,2022,32000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,29500
+4uxJ0,2026-12-10,Chevrolet,Cobalt,2023,23000,1.5,,Excellent,Sedan,White,Automatic,Petrol,Tashkent,10200
+4wRHI,2026-12-10,Chevrolet,Tracker,2024,18000,1.2,1,Good,Crossover,Black,Automatic,Petrol,Tashkent,14000
+4wYuF,2026-12-10,Chevrolet,Malibu,2018,138000,2.0,2,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,16500
+4xaaP,2026-12-10,Chevrolet,Nexia,2023,98000,1.5,,Good,Sedan,Black,Automatic,Gas-Petrol,Tashkent,8600
+4xsXU,2026-12-10,Chevrolet,Lacetti / Gentra,2019,110000,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,9300
+4xsns,2026-12-10,Chevrolet,Lacetti / Gentra,2019,81000,1.5,1,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,8500
+4xu1P,2026-12-10,Chevrolet,Cobalt,2022,99000,1.5,2,Excellent,Sedan,White,Automatic,Petrol,Tashkent,8650
+4n8dl,2026-12-11,Chevrolet,Nexia,2017,232700,1.5,,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,6500
+4uvVV,2026-12-11,Chevrolet,Malibu,2022,51000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,25200
+4x0wV,2026-12-11,Chevrolet,Tracker,2024,28000,1.2,1,Excellent,Crossover,Black,Automatic,Petrol,Tashkent,14400
+4xp1d,2026-12-11,Chevrolet,Cobalt,2023,27000,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,9200
+4xvg9,2026-12-11,Chevrolet,Lacetti / Gentra,2019,230000,1.5,2,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,8100
+4xwvP,2026-12-11,Chevrolet,Tracker,2025,21000,1.2,,Excellent,Crossover,White,Automatic,Petrol,Tashkent,15500
+4xwvo,2026-12-11,Chevrolet,Lacetti / Gentra,2019,101000,1.5,,Excellent,Sedan,Asphalt,Automatic,Petrol,Tashkent,8300
+43VoS,2026-12-12,Chevrolet,Malibu,2018,160000,2.4,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,16500
+4tbP9,2026-12-12,Chevrolet,Tracker,2024,20000,1.2,1,Excellent,Crossover,Blue,Automatic,Petrol,Tashkent,15800
+4tcgG,2026-12-12,Chevrolet,Malibu,2021,66000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,25000
+4v4wq,2026-12-12,Chevrolet,Malibu,2023,44000,2.0,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,24500
+4xAAf,2026-12-12,Chevrolet,Malibu,2022,71500,2.0,,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,26500
+4xAse,2026-12-12,Chevrolet,Lacetti / Gentra,2020,133000,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,10000
+4xhxB,2026-12-12,Chevrolet,Lacetti / Gentra,2020,54028,1.5,1,Good,Sedan,Asphalt,Automatic,Petrol,Tashkent,9500
+4xyTf,2026-12-12,Chevrolet,Malibu,2022,33000,2.0,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,23500
+3cYJF,2026-12-13,Chevrolet,Malibu,2022,17000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,33500
+4sjf5,2026-12-13,Chevrolet,Lacetti / Gentra,2019,69000,1.5,1,Good,Sedan,White,Automatic,Petrol,Tashkent,9700
+4uHx4,2026-12-13,Chevrolet,Tracker,2018,91000,1.8,2,Good,Crossover,White,Automatic,Petrol,Tashkent,9200
+4vhlR,2026-12-13,Chevrolet,Nexia,2022,45000,1.5,1,Excellent,Sedan,Asphalt,Automatic,Petrol,Tashkent,8500
+4xC7C,2026-12-13,Chevrolet,Cobalt,2023,71000,1.5,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,9300
+4xD8w,2026-12-13,Chevrolet,Lacetti / Gentra,2019,135000,1.5,,Average,Sedan,White,Automatic,Gas-Petrol,Tashkent,6800
+4xDGF,2026-12-13,Chevrolet,Malibu,2023,63000,2.0,,Good,Sedan,Black,Automatic,Petrol,Tashkent,25000
+4xqJY,2026-12-13,Chevrolet,Malibu,2023,58000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,23450
+40oAX,2026-12-14,Chevrolet,Malibu,2022,40000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,29000
+48COu,2026-12-14,Chevrolet,Damas,2023,63000,0.8,2,Excellent,Minivan,White,Manual,Gas-Petrol,Tashkent,5800
+4p8fy,2026-12-14,Chevrolet,Malibu,2021,87000,2.0,2,Good,Sedan,Black,Automatic,Petrol,Tashkent,23900
+4uyey,2026-12-14,Chevrolet,Malibu,2021,96000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,19500
+4xEfX,2026-12-14,Chevrolet,Tracker,2025,17200,1.2,1,Excellent,Crossover,White,Automatic,Petrol,Tashkent,15500
+4xEl6,2026-12-14,Chevrolet,Malibu,2024,46000,2.0,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,26000
+4r1ni,2026-12-15,Chevrolet,Lacetti / Gentra,2020,145000,1.5,2,Good,Sedan,White,Automatic,Petrol,Tashkent,8900
+4xDJo,2026-12-15,Chevrolet,Malibu,2022,73000,2.0,1,Good,Sedan,White,Automatic,Petrol,Tashkent,24100
+4xJcE,2026-12-15,Chevrolet,Lacetti / Gentra,2020,160000,1.5,1,Good,Sedan,White,Automatic,Gas-Petrol,Tashkent,7450
+4xKjk,2026-12-15,Chevrolet,Malibu,2022,29500,2.0,,Good,Sedan,Black,Automatic,Petrol,Tashkent,28300
+4xmzx,2026-12-15,Chevrolet,Malibu,2025,17000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,32000
+4xoJd,2026-12-15,Chevrolet,Malibu,2022,107000,2.0,1,Good,Sedan,Black,Automatic,Petrol,Tashkent,21900
+4gQlD,2026-12-16,Chevrolet,Lacetti / Gentra,2012,246000,1.8,1,Excellent,Sedan,Silver,Manual,Gas-Petrol,Tashkent,7200
+4oZq4,2026-12-16,Chevrolet,Malibu,2023,57000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,26500
+4uOAx,2026-12-16,Chevrolet,Tracker,2019,69000,1.8,1,Good,Crossover,Asphalt,Automatic,Petrol,Tashkent,11000
+4uOIc,2026-12-16,Chevrolet,Cobalt,2023,51274,1.5,1,Good,Sedan,White,Automatic,Gas-Petrol,Tashkent,9800
+4vg2W,2026-12-16,Chevrolet,Cobalt,2023,55600,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,9999
+4xKxE,2026-12-16,Chevrolet,Nexia,2019,120000,1.5,2,Good,Sedan,Brown,Automatic,Petrol,Tashkent,7800
+4xMfb,2026-12-16,Chevrolet,Malibu,2022,71000,2.0,2,Good,Sedan,Black,Automatic,Gas-Petrol,Tashkent,23800
+4xNhT,2026-12-16,Chevrolet,Cobalt,2015,150000,1.5,2,Excellent,Sedan,White,Automatic,Petrol,Tashkent,7700
+4xrHw,2026-12-16,Chevrolet,Malibu,2022,51000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,28000
+3Uf0Y,2026-12-17,Chevrolet,Nexia,2019,102915,1.5,1,Excellent,Sedan,Asphalt,Automatic,Gas-Petrol,Tashkent,9350
+4toWm,2026-12-17,Chevrolet,Malibu,2023,63000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,26700
+4trez,2026-12-17,Chevrolet,Tracker,2019,49600,1.8,,Excellent,Crossover,White,Automatic,Petrol,Tashkent,11600
+4vibt,2026-12-17,Chevrolet,Tracker,2024,41100,1.2,,Excellent,Crossover,Black,Automatic,Petrol,Tashkent,14200
+4xNNI,2026-12-17,Chevrolet,Malibu,2018,165000,2.0,1,Good,Sedan,Black,Automatic,Petrol,Tashkent,16000
+4xPLr,2026-12-17,Chevrolet,Cobalt,2024,10000,1.5,1,Excellent,Sedan,Gray,Automatic,Petrol,Tashkent,10500
+4xQMg,2026-12-17,Chevrolet,Malibu,2023,67000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,22900
+4xQMu,2026-12-17,Chevrolet,Cobalt,2024,33000,1.5,1,Good,Sedan,Asphalt,Automatic,Petrol,Tashkent,9500
+3Y9lP,2026-12-18,Chevrolet,Damas,2022,190000,0.8,2,Good,Minivan,White,Manual,Gas-Petrol,Tashkent,6000
+4vlVV,2026-12-18,Chevrolet,Malibu,2022,58900,2.0,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,25500
+4vlv5,2026-12-18,Chevrolet,Lacetti / Gentra,2020,115000,1.5,2,Good,Sedan,White,Automatic,Gas-Petrol,Tashkent,9600
+4vm1d,2026-12-18,Chevrolet,Malibu,2020,101000,1.5,2,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,17000
+4vnwy,2026-12-18,Chevrolet,Malibu,2018,227000,2.4,2,Excellent,Sedan,Black,Automatic,Gas-Petrol,Tashkent,16700
+4wNyO,2026-12-18,Chevrolet,Malibu,2022,62000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,24500
+4xR0O,2026-12-18,Chevrolet,Lacetti / Gentra,2020,204000,1.5,2,Excellent,Sedan,Silver,Automatic,Gas-Petrol,Tashkent,7700
+4xSsU,2026-12-18,Chevrolet,Nexia,2019,105000,1.5,1,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,7400
+4xTDH,2026-12-18,Chevrolet,Nexia,2018,212428,1.5,1,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,8700
+3FjqB,2026-12-19,Chevrolet,Lacetti / Gentra,2020,62000,1.5,1,Good,Sedan,White,Automatic,Gas-Petrol,Tashkent,13000
+3up1W,2026-12-19,Chevrolet,Nexia,2019,110000,1.5,1,Excellent,Sedan,Brown,Automatic,Petrol,Tashkent,11800
+4qCEx,2026-12-19,Chevrolet,Lacetti / Gentra,2020,23000,1.5,2,Excellent,Sedan,Silver,Automatic,Petrol,Tashkent,10900
+4uYGb,2026-12-19,Chevrolet,Malibu,2022,46000,2.0,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,25650
+4vp2T,2026-12-19,Chevrolet,Tracker,2023,77932,1.2,1,Excellent,Crossover,Black,Automatic,Gas-Petrol,Tashkent,14200
+4vpqw,2026-12-19,Chevrolet,Cobalt,2023,37700,1.5,,Excellent,Sedan,White,Automatic,Petrol,Tashkent,9800
+4vrw4,2026-12-19,Chevrolet,Malibu,2023,48000,2.0,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,23300
+4wHnl,2026-12-19,Chevrolet,Cobalt,2024,11912,1.5,1,Good,Sedan,Blue,Automatic,Petrol,Tashkent,10500
+4xUJa,2026-12-19,Chevrolet,Malibu,2022,36000,2.0,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,25299
+4xVmI,2026-12-19,Chevrolet,Cobalt,2024,30000,1.5,2,Excellent,Sedan,White,Automatic,Petrol,Tashkent,10100
+3hEdL,2026-12-20,Chevrolet,Lacetti / Gentra,2010,198000,1.8,1,Excellent,Sedan,White,Manual,Petrol,Tashkent,9500
+4carL,2026-12-20,Chevrolet,Lacetti / Gentra,2020,114000,1.5,1,Excellent,Sedan,Asphalt,Automatic,Gas-Petrol,Tashkent,12800
+4jQ3J,2026-12-20,Chevrolet,Malibu,2022,66000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,24900
+4r8wt,2026-12-20,Chevrolet,Malibu,2021,46000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,27000
+4vrNm,2026-12-20,Chevrolet,Nexia,2016,32000,1.6,1,Excellent,Sedan,White,Manual,Petrol,Tashkent,8000
+4vs5y,2026-12-20,Chevrolet,Malibu,2022,34000,2.0,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,27400
+4vyBn,2026-12-20,Chevrolet,Malibu,2019,198000,2.0,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,14900
+4w0U2,2026-12-20,Chevrolet,Lacetti / Gentra,2020,124354,1.5,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,10900
+4w2fN,2026-12-20,Chevrolet,Nexia,2017,70000,1.5,1,Average,Sedan,White,Automatic,Petrol,Tashkent,8500
+4xVwu,2026-12-20,Chevrolet,Lacetti / Gentra,2020,140000,1.5,,Excellent,Sedan,Gray,Automatic,Gas-Petrol,Tashkent,9000
+4xZvt,2026-12-20,Chevrolet,Malibu,2024,48000,2.0,1,Good,Sedan,Black,Automatic,Petrol,Tashkent,25700
+3N7G8,2026-12-21,Chevrolet,Nexia,2020,45000,1.5,2,Excellent,Sedan,Asphalt,Automatic,Petrol,Tashkent,11000
+4iEur,2026-12-21,Chevrolet,Cobalt,2022,73000,1.5,2,Excellent,Sedan,Asphalt,Automatic,Gas-Petrol,Tashkent,10150
+4kDWZ,2026-12-21,Chevrolet,Tracker,2025,17500,1.2,1,Excellent,Crossover,White,Automatic,Petrol,Tashkent,17100
+4vBKI,2026-12-21,Chevrolet,Cobalt,2023,60000,1.5,2,Good,Sedan,White,Automatic,Petrol,Tashkent,9800
+4xVF2,2026-12-21,Chevrolet,Nexia,2021,119000,1.5,1,Good,Sedan,Asphalt,Automatic,Petrol,Tashkent,7650
+4xZZP,2026-12-21,Chevrolet,Nexia,2019,61000,1.5,1,Excellent,Sedan,Gray,Automatic,Petrol,Tashkent,7300
+4y1C6,2026-12-21,Chevrolet,Lacetti / Gentra,2019,47154,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,9000
+4y2pH,2026-12-21,Chevrolet,Lacetti / Gentra,2022,39000,1.5,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,11800
+48Vdr,2026-12-22,Chevrolet,Malibu,2023,43000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,28000
+4fB3W,2026-12-22,Chevrolet,Spark,2022,86000,1.25,2,Good,Hatchback,Brown,Automatic,Petrol,Tashkent,9000
+4heXn,2026-12-22,Chevrolet,Nexia,2019,140000,1.5,2,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,8600
+4p5qB,2026-12-22,Chevrolet,Spark,2011,185000,1.0,1,Good,Hatchback,White,Manual,Petrol,Tashkent,4200
+4qKge,2026-12-22,Chevrolet,Malibu,2022,100000,2.0,2,Excellent,Sedan,Gold,Automatic,Petrol,Tashkent,24000
+4tEid,2026-12-22,Chevrolet,Lacetti / Gentra,2022,119000,1.5,2,Good,Sedan,White,Automatic,Gas-Petrol,Tashkent,11200
+4tEuK,2026-12-22,Chevrolet,Cobalt,2021,16000,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,11500
+4tFeb,2026-12-22,Chevrolet,Lacetti / Gentra,2020,67000,1.5,2,Excellent,Sedan,White,Automatic,Petrol,Tashkent,10000
+4tqhp,2026-12-22,Chevrolet,Tracker,2023,5000,1.2,1,Excellent,Crossover,White,Automatic,Petrol,Tashkent,14200
+4uytb,2026-12-22,Chevrolet,Tracker,2024,23000,1.2,1,Excellent,Crossover,Black,Automatic,Petrol,Tashkent,14600
+4vVr7,2026-12-22,Chevrolet,Lacetti / Gentra,2019,139863,1.5,1,Excellent,Sedan,Asphalt,Automatic,Petrol,Tashkent,9500
+4vePw,2026-12-22,Chevrolet,Tracker,2019,40000,1.8,1,Excellent,Crossover,White,Automatic,Petrol,Tashkent,11000
+4vvSs,2026-12-22,Chevrolet,Cobalt,2023,69000,1.5,2,Good,Sedan,Brown,Automatic,Petrol,Tashkent,9100
+4vx98,2026-12-22,Chevrolet,Nexia,2017,235000,1.5,2,Good,Sedan,White,Automatic,Gas-Petrol,Tashkent,6100
+4vxuC,2026-12-22,Chevrolet,Tracker,2023,19800,1.2,1,Excellent,Crossover,Black,Automatic,Petrol,Tashkent,14700
+4vznj,2026-12-22,Chevrolet,Nexia,2018,185000,1.6,1,Excellent,Sedan,Brown,Automatic,Gas-Petrol,Tashkent,7500
+4xMi5,2026-12-22,Chevrolet,Malibu,2022,71000,2.0,2,Good,Sedan,Black,Automatic,Gas-Petrol,Tashkent,23400
+4y3Un,2026-12-22,Chevrolet,Spark,2022,81000,1.25,2,Excellent,Hatchback,White,Automatic,Petrol,Tashkent,7900
+4y3db,2026-12-22,Chevrolet,Malibu,2022,42000,2.0,,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,25150
+4y5tF,2026-12-22,Chevrolet,Malibu,2022,74000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,23000
+3942N,2026-12-23,Chevrolet,Lacetti / Gentra,2020,17300,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,16300
+3i5iH,2026-12-23,Chevrolet,Malibu,2021,49000,2.0,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,28000
+40mEd,2026-12-23,Chevrolet,Nexia,2022,40000,1.5,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,9200
+4qO8e,2026-12-23,Chevrolet,Lacetti / Gentra,2020,112000,1.5,1,Good,Sedan,White,Automatic,Gas-Petrol,Tashkent,9200
+4uEGO,2026-12-23,Chevrolet,Malibu,2023,40000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,28500
+4vAWA,2026-12-23,Chevrolet,Lacetti / Gentra,2022,153000,1.5,2,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,11700
+4vAeJ,2026-12-23,Chevrolet,Nexia,2019,128000,1.5,1,Good,Sedan,Cherry,Automatic,Gas-Petrol,Tashkent,7300
+4vBFa,2026-12-23,Chevrolet,Spark,2017,107000,1.25,1,Excellent,Hatchback,White,Automatic,Petrol,Tashkent,6500
+4vyrF,2026-12-23,Chevrolet,Lacetti / Gentra,2020,112000,1.5,2,Good,Sedan,White,Automatic,Petrol,Tashkent,9800
+4x4uc,2026-12-23,Chevrolet,Malibu,2022,78000,2.0,,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,26900
+4x7ok,2026-12-23,Chevrolet,Malibu,2022,45000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,25000
+4y6jc,2026-12-23,Chevrolet,Lacetti / Gentra,2019,254000,1.5,3,Good,Sedan,Brown,Automatic,Gas-Petrol,Tashkent,6900
+4y6yY,2026-12-23,Chevrolet,Lacetti / Gentra,2022,51000,1.5,,Good,Sedan,White,Automatic,Gas-Petrol,Tashkent,10800
+4y8AE,2026-12-23,Chevrolet,Malibu,2022,33000,2.0,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,23250
+4y8rX,2026-12-23,Chevrolet,Malibu,2022,43000,2.0,3,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,21900
+4i10Q,2026-12-24,Chevrolet,Lacetti / Gentra,2022,22000,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,15000
+4sl5r,2026-12-24,Chevrolet,Malibu,2020,137000,2.0,2,Good,Sedan,Black,Automatic,Gas-Petrol,Tashkent,22000
+4sl74,2026-12-24,Chevrolet,Nexia,2020,155600,1.5,1,Excellent,Sedan,Silver,Manual,Petrol,Tashkent,7100
+4uB8G,2026-12-24,Chevrolet,Tracker,2023,30000,1.2,1,Excellent,Crossover,Black,Automatic,Petrol,Tashkent,14500
+4vATO,2026-12-24,Chevrolet,Nexia,2019,215000,1.5,1,Good,Sedan,White,Manual,Gas-Petrol,Tashkent,5800
+4vGcU,2026-12-24,Chevrolet,Malibu,2020,197000,2.0,1,Average,Sedan,Black,Automatic,Gas-Petrol,Tashkent,14000
+4vPAE,2026-12-24,Chevrolet,Tracker,2023,45000,1.3,1,Excellent,Crossover,Black,Automatic,Petrol,Tashkent,11750
+4xJd7,2026-12-24,Chevrolet,Lacetti / Gentra,2018,85079,1.5,1,Good,Sedan,Brown,Automatic,Gas-Petrol,Tashkent,8700
+4xPIA,2026-12-24,Chevrolet,Nexia,2019,164000,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,7300
+4y4g9,2026-12-24,Chevrolet,Lacetti / Gentra,2020,52300,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,10000
+4y7LU,2026-12-24,Chevrolet,Cobalt,2024,37500,1.5,1,Good,Sedan,White,Automatic,Gas-Petrol,Tashkent,10150
+4y9Y4,2026-12-24,Chevrolet,Nexia,2019,67000,1.5,1,Good,Sedan,Asphalt,Automatic,Petrol,Tashkent,7700
+4yaA8,2026-12-24,Chevrolet,Malibu,2021,26000,2.0,1,Good,Sedan,Black,Automatic,Petrol,Tashkent,24500
+4yaJx,2026-12-24,Chevrolet,Malibu,2023,58000,2.0,4,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,23200
+4yaPh,2026-12-24,Chevrolet,Nexia,2019,146000,1.6,,Good,Sedan,White,Automatic,Petrol,Tashkent,8000
+4ybrd,2026-12-24,Chevrolet,Malibu,2023,40000,2.5,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,25900
+3vNav,2026-12-25,Chevrolet,Cobalt,2014,134000,1.5,1,Excellent,Sedan,Light Blue,Automatic,Petrol,Tashkent,9300
+4ppJp,2026-12-25,Chevrolet,Cobalt,2023,88000,1.5,1,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,10000
+4smlR,2026-12-25,Chevrolet,Tracker,2023,45000,1.3,1,Excellent,Crossover,Black,Automatic,Petrol,Tashkent,14200
+4vIke,2026-12-25,Chevrolet,Cobalt,2023,42000,1.5,2,Excellent,Sedan,Blue,Automatic,Petrol,Tashkent,9450
+4w8rc,2026-12-25,Chevrolet,Cobalt,2023,32000,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,10550
+4wfwV,2026-12-25,Chevrolet,Nexia,2019,185000,1.5,1,Average,Sedan,Asphalt,Automatic,Petrol,Tashkent,7500
+4wxMb,2026-12-25,Chevrolet,Nexia,2022,20000,1.5,1,Excellent,Sedan,Cherry,Automatic,Petrol,Tashkent,8700
+4xBY4,2026-12-25,Chevrolet,Lacetti / Gentra,2019,149000,1.5,,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,8000
+4xVme,2026-12-25,Chevrolet,Malibu,2021,44600,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,28000
+4xWG1,2026-12-25,Chevrolet,Nexia,2020,41500,1.6,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,8000
+4xWwi,2026-12-25,Chevrolet,Tracker,2024,30000,1.3,1,Excellent,Crossover,White,Automatic,Petrol,Tashkent,15200
+4y6Sq,2026-12-25,Chevrolet,Nexia,2018,75000,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,7400
+4ybJi,2026-12-25,Chevrolet,Cobalt,2024,19900,1.5,1,Good,Sedan,White,Automatic,Petrol,Tashkent,10100
+4yc9z,2026-12-25,Chevrolet,Lacetti / Gentra,2022,110000,1.5,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,12000
+4ycj6,2026-12-25,Chevrolet,Malibu,2023,64000,2.0,1,Good,Sedan,Gray,Automatic,Petrol,Tashkent,23500
+4ycsM,2026-12-25,Chevrolet,Malibu,2022,61000,2.0,2,Good,Sedan,Black,Automatic,Petrol,Tashkent,24500
+4yd0j,2026-12-25,Chevrolet,Tracker,2025,44000,1.2,1,Excellent,Crossover,White,Automatic,Gas-Petrol,Tashkent,16800
+49xgB,2026-12-26,Chevrolet,Tracker,2020,107000,1.8,2,Good,Crossover,Blue,Automatic,Gas-Petrol,Tashkent,9425
+4dF7e,2026-12-26,Chevrolet,Tracker,2023,38000,1.3,1,Good,Crossover,Black,Automatic,Petrol,Tashkent,13400
+4ptkH,2026-12-26,Chevrolet,Tracker,2024,19000,1.2,1,Excellent,Crossover,Black,Automatic,Petrol,Tashkent,16000
+4soA9,2026-12-26,Chevrolet,Lacetti / Gentra,2019,190000,1.5,1,Good,Sedan,Asphalt,Automatic,Petrol,Tashkent,7800
+4th60,2026-12-26,Chevrolet,Malibu,2020,77000,1.5,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,19000
+4uiE7,2026-12-26,Chevrolet,Spark,2020,80000,1.25,,Excellent,Hatchback,White,Manual,Petrol,Tashkent,6100
+4uxxa,2026-12-26,Chevrolet,Lacetti / Gentra,2020,44000,1.6,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,9900
+4vRJH,2026-12-26,Chevrolet,Lacetti / Gentra,2020,170000,1.5,1,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,10000
+4w11r,2026-12-26,Chevrolet,Lacetti / Gentra,2019,233900,1.5,1,Average,Sedan,Black,Automatic,Gas-Petrol,Tashkent,8500
+4w9O1,2026-12-26,Chevrolet,Cobalt,2020,124000,1.5,,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,8600
+4wwFA,2026-12-26,Chevrolet,Malibu,2022,46000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,25000
+4x7Gu,2026-12-26,Chevrolet,Nexia,2020,95000,1.5,1,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,6700
+4x9yA,2026-12-26,Chevrolet,Lacetti / Gentra,2019,8300,1.5,2,Good,Sedan,Asphalt,Automatic,Gas-Petrol,Tashkent,8200
+4xKz4,2026-12-26,Chevrolet,Malibu,2022,64000,2.0,4,Excellent,Sedan,White,Automatic,Petrol,Tashkent,25500
+4xdH0,2026-12-26,Chevrolet,Malibu,2021,89000,2.0,,Good,Sedan,White,Automatic,Petrol,Tashkent,20400
+4yeV6,2026-12-26,Chevrolet,Cobalt,2024,83000,1.5,1,Good,Sedan,Asphalt,Automatic,Gas-Petrol,Tashkent,8500
+4yek9,2026-12-26,Chevrolet,Lacetti / Gentra,2019,104000,1.5,,Good,Sedan,White,Automatic,Gas-Petrol,Tashkent,8300
+4yewm,2026-12-26,Chevrolet,Lacetti / Gentra,2022,41000,1.5,,Good,Sedan,White,Automatic,Gas-Petrol,Tashkent,10800
+4yfS7,2026-12-26,Chevrolet,Lacetti / Gentra,2020,103000,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,8700
+4yfUh,2026-12-26,Chevrolet,Malibu,2023,90000,2.0,1,Good,Sedan,Black,Automatic,Petrol,Tashkent,21200
+4yfcM,2026-12-26,Chevrolet,Lacetti / Gentra,2019,178000,1.6,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,7800
+4yfpJ,2026-12-26,Chevrolet,Malibu,2025,11182,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,32000
+4yfuk,2026-12-26,Chevrolet,Malibu,2022,36000,2.0,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,25200
+4ygCS,2026-12-26,Chevrolet,Malibu,2020,61000,2.0,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,18850
+4ygaQ,2026-12-26,Chevrolet,Lacetti / Gentra,2022,100000,1.5,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,10500
+4ygzg,2026-12-26,Chevrolet,Lacetti / Gentra,2019,127000,1.5,2,Good,Sedan,White,Automatic,Gas-Petrol,Tashkent,9200
+3e65d,2026-12-27,Chevrolet,Malibu,2022,14943,2.0,,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,33800
+3qbv7,2026-12-27,Chevrolet,Malibu,2023,34000,2.0,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,24000
+4rx7k,2026-12-27,Chevrolet,Spark,2023,24800,1.0,1,Excellent,Hatchback,White,Automatic,Petrol,Tashkent,9500
+4vKgs,2026-12-27,Chevrolet,Malibu,2021,75000,2.4,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,23500
+4va5h,2026-12-27,Chevrolet,Malibu,2020,98000,2.0,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,19480
+4wk71,2026-12-27,Chevrolet,Tracker,2023,32000,1.2,1,Excellent,Crossover,Black,Automatic,Petrol,Tashkent,14000
+4wlkx,2026-12-27,Chevrolet,Malibu,2020,104000,2.0,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,27500
+4xBWf,2026-12-27,Chevrolet,Lacetti / Gentra,2020,108000,1.5,,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,8200
+4xCVl,2026-12-27,Chevrolet,Malibu,2022,90252,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,22900
+4xDtq,2026-12-27,Chevrolet,Malibu,2022,80000,2.0,,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,24900
+4xh3S,2026-12-27,Chevrolet,Malibu,2021,95000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,19300
+4y0Y6,2026-12-27,Chevrolet,Malibu,2022,29600,2.0,1,Good,Sedan,Black,Automatic,Petrol,Tashkent,27800
+4y1Fr,2026-12-27,Chevrolet,Malibu,2020,71000,2.0,2,Excellent,Sedan,White,Automatic,Petrol,Tashkent,18500
+4y2fC,2026-12-27,Chevrolet,Spark,2022,68000,1.25,2,Excellent,Hatchback,Black,Automatic,Gas-Petrol,Tashkent,9300
+4y2qa,2026-12-27,Chevrolet,Malibu,2022,106000,2.0,,Good,Sedan,Black,Automatic,Petrol,Tashkent,19900
+4yhow,2026-12-27,Chevrolet,Malibu,2021,84000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,19200
+4yi0j,2026-12-27,Chevrolet,Nexia,2019,110000,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,7700
+4yiGz,2026-12-27,Chevrolet,Nexia,2018,103000,1.5,1,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,6000
+4yiUy,2026-12-27,Chevrolet,Malibu,2022,58000,2.0,2,Good,Sedan,Black,Automatic,Petrol,Tashkent,24200
+4yiW2,2026-12-27,Chevrolet,Malibu,2022,68000,2.0,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,24900
+4yiWO,2026-12-27,Chevrolet,Malibu,2024,70000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,23200
+4yiYF,2026-12-27,Chevrolet,Malibu,2020,33000,2.0,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,25000
+4q6Os,2026-12-28,Chevrolet,Malibu,2022,80000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,26000
+4tUqf,2026-12-28,Chevrolet,Malibu,2020,35000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,25950
+4tYvY,2026-12-28,Chevrolet,Malibu,2020,130000,2.0,2,Good,Sedan,Black,Automatic,Gas-Petrol,Tashkent,18300
+4uJuw,2026-12-28,Chevrolet,Malibu,2021,150000,2.0,1,Good,Sedan,Black,Automatic,Petrol,Tashkent,22000
+4vxPU,2026-12-28,Chevrolet,Malibu,2023,65000,2.0,1,Good,Sedan,Black,Automatic,Petrol,Tashkent,24300
+4x1Ba,2026-12-28,Chevrolet,Malibu,2022,92000,2.0,1,Good,Sedan,White,Automatic,Petrol,Tashkent,21500
+4xD6e,2026-12-28,Chevrolet,Tracker,2022,90566,1.2,1,Excellent,Crossover,Asphalt,Automatic,Gas-Petrol,Tashkent,13500
+4xD8U,2026-12-28,Chevrolet,Malibu,2022,41000,2.0,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,26600
+4xOes,2026-12-28,Chevrolet,Nexia,2019,75000,1.5,1,Good,Sedan,Asphalt,Automatic,Petrol,Tashkent,7700
+4xahb,2026-12-28,Chevrolet,Malibu,2022,80000,2.4,,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,27000
+4xiYK,2026-12-28,Chevrolet,Malibu,2024,13500,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,31500
+4xjH1,2026-12-28,Chevrolet,Lacetti / Gentra,2020,184000,1.6,2,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,8100
+4xpoi,2026-12-28,Chevrolet,Lacetti / Gentra,2020,52000,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,10000
+4y1pW,2026-12-28,Chevrolet,Nexia,2019,150000,1.5,2,Good,Sedan,White,Automatic,Gas-Petrol,Tashkent,6700
+4y3EU,2026-12-28,Chevrolet,Damas,2024,15000,0.8,1,Excellent,Minivan,White,Manual,Petrol,Tashkent,6500
+4y3jb,2026-12-28,Chevrolet,Malibu,2025,31000,2.0,1,Good,Sedan,Black,Automatic,Petrol,Tashkent,33000
+4y4ed,2026-12-28,Chevrolet,Damas,2023,33800,0.8,1,Excellent,Minivan,White,Manual,Gas-Petrol,Tashkent,6000
+4y7jY,2026-12-28,Chevrolet,Spark,2017,219000,1.25,2,Good,Hatchback,White,Manual,Gas-Petrol,Tashkent,5200
+4y9pU,2026-12-28,Chevrolet,Malibu,2020,64000,2.0,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,23700
+4ycOL,2026-12-28,Chevrolet,Malibu,2022,26500,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,28500
+4yeZL,2026-12-28,Chevrolet,Cobalt,2023,87300,1.5,1,Good,Sedan,White,Automatic,Petrol,Tashkent,8800
+4ygJh,2026-12-28,Chevrolet,Malibu,2020,72000,2.0,2,Good,Sedan,Black,Automatic,Petrol,Tashkent,18000
+4yh8W,2026-12-28,Chevrolet,Tracker,2023,28000,1.2,1,Excellent,Crossover,Silver,Automatic,Petrol,Tashkent,15000
+4yjga,2026-12-28,Chevrolet,Spark,2013,151000,1.25,1,Good,Hatchback,White,Manual,Petrol,Tashkent,4600
+4yjuI,2026-12-28,Chevrolet,Nexia,2019,86000,1.5,4,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,7390
+4yjxN,2026-12-28,Chevrolet,Cobalt,2024,78000,1.5,1,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,9500
+4ykC9,2026-12-28,Chevrolet,Lacetti / Gentra,2020,16000,1.5,1,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,9000
+4ykCA,2026-12-28,Chevrolet,Malibu,2022,102000,2.0,2,Good,Sedan,Black,Automatic,Gas-Petrol,Tashkent,19500
+4ykJO,2026-12-28,Chevrolet,Malibu,2025,25000,2.0,,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,28900
+4ykWI,2026-12-28,Chevrolet,Malibu,2022,45000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,24500
+4yke6,2026-12-28,Chevrolet,Cobalt,2024,43000,1.5,1,Excellent,Sedan,Gray,Automatic,Petrol,Tashkent,9500
+4yktE,2026-12-28,Chevrolet,Cobalt,2023,94000,1.5,1,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,8650
+4yl41,2026-12-28,Chevrolet,Cobalt,2022,100000,1.5,1,Good,Sedan,White,Automatic,Petrol,Tashkent,8200
+4ylCI,2026-12-28,Chevrolet,Malibu,2020,145000,2.0,2,Good,Sedan,Black,Automatic,Gas-Petrol,Tashkent,17000
+4ylIV,2026-12-28,Chevrolet,Tracker,2024,26000,1.3,1,Excellent,Crossover,Black,Automatic,Petrol,Tashkent,14100
+4ylKh,2026-12-28,Chevrolet,Malibu,2021,68000,2.0,,Excellent,Sedan,Brown,Automatic,Petrol,Tashkent,22200
+4ylep,2026-12-28,Chevrolet,Cobalt,2020,336000,1.5,1,Average,Sedan,White,Automatic,Gas-Petrol,Tashkent,7000
+4ylf4,2026-12-28,Chevrolet,Cobalt,2013,286000,1.5,,Good,Sedan,Light Blue,Automatic,Gas-Petrol,Tashkent,5800
+3QrO1,2026-12-29,Chevrolet,Nexia,2019,200000,1.5,2,Good,Sedan,White,Automatic,Petrol,Tashkent,9000
+3x7p5,2026-12-29,Chevrolet,Lacetti / Gentra,2022,46377,1.5,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,17600
+4c1g6,2026-12-29,Chevrolet,Spark,2015,104000,1.0,1,Good,Hatchback,Red,Automatic,Petrol,Tashkent,4999
+4o6VC,2026-12-29,Chevrolet,Malibu,2020,37000,2.0,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,24000
+4piz1,2026-12-29,Chevrolet,Malibu,2020,37000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,28500
+4rzIq,2026-12-29,Chevrolet,Malibu,2018,105000,2.0,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,17500
+4szYi,2026-12-29,Chevrolet,Tracker,2019,78000,1.8,2,Excellent,Crossover,White,Automatic,Petrol,Tashkent,11000
+4tgGb,2026-12-29,Chevrolet,Malibu,2024,28000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,28000
+4u07t,2026-12-29,Chevrolet,Malibu,2021,60000,2.0,1,Excellent,Sedan,Blue,Automatic,Petrol,Tashkent,25800
+4u12w,2026-12-29,Chevrolet,Lacetti / Gentra,2022,121000,1.5,2,Good,Sedan,Black,Automatic,Petrol,Tashkent,11600
+4vyvs,2026-12-29,Chevrolet,Malibu,2022,52000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,25000
+4wA04,2026-12-29,Chevrolet,Malibu,2024,7000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,32000
+4x9Co,2026-12-29,Chevrolet,Cobalt,2022,41500,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,9000
+4xBbe,2026-12-29,Chevrolet,Malibu,2020,89000,2.0,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,20000
+4xG41,2026-12-29,Chevrolet,Malibu,2023,38000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,26600
+4xO2B,2026-12-29,Chevrolet,Cobalt,2024,36000,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,10000
+4xO8i,2026-12-29,Chevrolet,Malibu,2023,59000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,22800
+4xVtC,2026-12-29,Chevrolet,Nexia,2022,18000,1.5,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,9800
+4xYmU,2026-12-29,Chevrolet,Spark,2011,220000,1.0,1,Excellent,Hatchback,White,Manual,Petrol,Tashkent,3600
+4xgM8,2026-12-29,Chevrolet,Cobalt,2025,38000,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,11000
+4xnUi,2026-12-29,Chevrolet,Malibu,2023,46000,2.0,2,Good,Sedan,White,Automatic,Petrol,Tashkent,24500
+4xvVF,2026-12-29,Chevrolet,Lacetti / Gentra,2021,29000,1.5,,Excellent,Sedan,White,Automatic,Petrol,Tashkent,11600
+4xwQs,2026-12-29,Chevrolet,Cobalt,2023,28700,1.5,1,Excellent,Sedan,Brown,Automatic,Petrol,Tashkent,8350
+4y3pA,2026-12-29,Chevrolet,Cobalt,2020,106000,1.5,1,Excellent,Sedan,Gray,Automatic,Petrol,Tashkent,8500
+4y7gs,2026-12-29,Chevrolet,Malibu,2024,29500,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,26500
+4ybZR,2026-12-29,Chevrolet,Malibu,2023,58000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,25000
+4ycR5,2026-12-29,Chevrolet,Nexia,2019,255000,1.5,2,Good,Sedan,Asphalt,Automatic,Gas-Petrol,Tashkent,6350
+4ycbt,2026-12-29,Chevrolet,Malibu,2022,36000,2.0,1,Good,Sedan,White,Automatic,Petrol,Tashkent,24300
+4yczE,2026-12-29,Chevrolet,Tracker,2024,29000,1.2,1,Excellent,Crossover,Black,Automatic,Petrol,Tashkent,13500
+4ydox,2026-12-29,Chevrolet,Tracker,2024,18500,1.2,1,Excellent,Crossover,Black,Automatic,Petrol,Tashkent,15000
+4yfZu,2026-12-29,Chevrolet,Lacetti / Gentra,2021,115000,1.5,,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,10600
+4ygZf,2026-12-29,Chevrolet,Malibu,2022,65000,2.0,2,Good,Sedan,White,Automatic,Petrol,Tashkent,22000
+4yjtQ,2026-12-29,Chevrolet,Malibu,2023,68000,2.0,1,Good,Sedan,Black,Automatic,Gas-Petrol,Tashkent,23200
+4yl8w,2026-12-29,Chevrolet,Spark,2013,7777,1.25,2,Excellent,Hatchback,Silver,Manual,Gas-Petrol,Tashkent,3450
+4ymCJ,2026-12-29,Chevrolet,Cobalt,2023,196000,1.5,2,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,9300
+4ymE8,2026-12-29,Chevrolet,Malibu,2023,70000,2.0,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,23200
+4ymNH,2026-12-29,Chevrolet,Malibu,2021,56000,2.0,2,Good,Sedan,White,Automatic,Petrol,Tashkent,22950
+4ymr7,2026-12-29,Chevrolet,Lacetti / Gentra,2020,108000,1.5,,Good,Sedan,White,Automatic,Gas-Petrol,Tashkent,7500
+4yn95,2026-12-29,Chevrolet,Lacetti / Gentra,2022,159000,1.5,2,Excellent,Sedan,Black,Automatic,Gas-Petrol,Tashkent,9000
+4ynPT,2026-12-29,Chevrolet,Tracker,2024,17000,1.2,1,Excellent,Crossover,Black,Automatic,Gas-Petrol,Tashkent,15000
+4ynXP,2026-12-29,Chevrolet,Malibu,2018,140000,2.4,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,14000
+4ynhP,2026-12-29,Chevrolet,Spark,2021,215000,1.2,1,Average,Hatchback,White,Automatic,Petrol,Tashkent,6300
+4ynss,2026-12-29,Chevrolet,Tracker,2025,12033,1.2,1,Excellent,Crossover,White,Automatic,Petrol,Tashkent,15800
+4yo1P,2026-12-29,Chevrolet,Lacetti / Gentra,2022,15000,1.5,1,Good,Sedan,Black,Automatic,Petrol,Tashkent,12500
+4yo3A,2026-12-29,Chevrolet,Malibu,2024,27950,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,26200
+4yo9f,2026-12-29,Chevrolet,Lacetti / Gentra,2022,69000,1.5,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,11200
+4yoe0,2026-12-29,Chevrolet,Nexia,2019,148000,1.5,1,Good,Sedan,Silver,Automatic,Gas-Petrol,Tashkent,6200
+4yojn,2026-12-29,Chevrolet,Malibu,2022,35000,2.0,1,Good,Sedan,White,Automatic,Petrol,Tashkent,23000
+2ZN9c,2026-12-30,Chevrolet,Malibu,2018,95000,2.4,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,24600
+3CJ9b,2026-12-30,Chevrolet,Malibu,2012,335000,2.4,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,14550
+3RXI9,2026-12-30,Chevrolet,Malibu,2025,7000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,37500
+3YToA,2026-12-30,Chevrolet,Malibu,2012,89000,2.4,1,Good,Sedan,White,Manual,Gas-Petrol,Tashkent,12200
+3mIlu,2026-12-30,Chevrolet,Nexia,2020,59800,1.5,1,Good,Sedan,White,Manual,Petrol,Tashkent,10900
+3mJ3F,2026-12-30,Chevrolet,Malibu,2018,84000,2.0,,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,24800
+48N3K,2026-12-30,Chevrolet,Malibu,2022,18000,2.0,1,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,33000
+4fTNJ,2026-12-30,Chevrolet,Spark,2019,200000,1.25,1,Good,Hatchback,White,Manual,Gas-Petrol,Tashkent,5500
+4r7so,2026-12-30,Chevrolet,Malibu,2022,70000,2.0,1,Excellent,Sedan,Silver,Automatic,Petrol,Tashkent,24000
+4r9ZR,2026-12-30,Chevrolet,Spark,2017,181000,1.25,2,Good,Hatchback,Asphalt,Automatic,Petrol,Tashkent,6200
+4sBaE,2026-12-30,Chevrolet,Malibu,2023,73000,2.0,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,26000
+4tIqK,2026-12-30,Chevrolet,Tracker,2024,10000,1.2,1,Excellent,Crossover,Asphalt,Automatic,Petrol,Tashkent,15500
+4u1Px,2026-12-30,Chevrolet,Spark,2011,282560,1.0,4,Excellent,Hatchback,White,Manual,Gas-Petrol,Tashkent,4150
+4uw2Q,2026-12-30,Chevrolet,Spark,2019,65500,1.25,1,Excellent,Hatchback,White,Automatic,Petrol,Tashkent,7500
+4v9q3,2026-12-30,Chevrolet,Spark,2023,39000,1.25,2,Excellent,Hatchback,White,Automatic,Petrol,Tashkent,8500
+4vard,2026-12-30,Chevrolet,Damas,2024,33000,0.8,1,Excellent,Minivan,White,Manual,Gas-Petrol,Tashkent,5600
+4vhZe,2026-12-30,Chevrolet,Cobalt,2023,63000,1.5,2,Excellent,Sedan,White,Automatic,Petrol,Tashkent,9600
+4vsJm,2026-12-30,Chevrolet,Spark,2011,402000,1.0,2,Good,Hatchback,White,Manual,Gas-Petrol,Tashkent,3900
+4vxks,2026-12-30,Chevrolet,Spark,2015,337500,1.25,3,Average,Hatchback,White,Manual,Gas-Petrol,Tashkent,4500
+4x0Bo,2026-12-30,Chevrolet,Spark,2019,95800,1.2,1,Excellent,Hatchback,White,Automatic,Petrol,Tashkent,6200
+4x2kO,2026-12-30,Chevrolet,Tracker,2024,65000,1.2,1,Excellent,Crossover,Black,Automatic,Gas-Petrol,Tashkent,13650
+4xBNQ,2026-12-30,Chevrolet,Cobalt,2023,32000,1.5,,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,9500
+4xCxE,2026-12-30,Chevrolet,Cobalt,2022,92000,1.5,1,Good,Sedan,Asphalt,Automatic,Petrol,Tashkent,8400
+4xUoC,2026-12-30,Chevrolet,Spark,2014,288000,1.25,1,Excellent,Hatchback,White,Manual,Petrol,Tashkent,4600
+4xbCx,2026-12-30,Chevrolet,Malibu,2021,67000,2.0,,Excellent,Sedan,White,Automatic,Petrol,Tashkent,22500
+4xhYE,2026-12-30,Chevrolet,Tracker,2024,44000,1.2,1,Excellent,Crossover,Black,Automatic,Petrol,Tashkent,13800
+4xpgn,2026-12-30,Chevrolet,Malibu,2022,48500,2.0,,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,25200
+4xsAm,2026-12-30,Chevrolet,Nexia,2020,215000,1.5,,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,6700
+4y6JM,2026-12-30,Chevrolet,Cobalt,2019,192000,1.5,2,Good,Sedan,White,Automatic,Petrol,Tashkent,7000
+4y7jf,2026-12-30,Chevrolet,Tracker,2023,38700,1.2,1,Excellent,Crossover,Black,Automatic,Petrol,Tashkent,13500
+4yaJz,2026-12-30,Chevrolet,Nexia,2020,60000,1.5,,Excellent,Sedan,White,Manual,Gas-Petrol,Tashkent,6800
+4yabO,2026-12-30,Chevrolet,Spark,2019,137000,1.25,3,Good,Hatchback,White,Manual,Gas-Petrol,Tashkent,5300
+4yd1i,2026-12-30,Chevrolet,Spark,2018,91000,1.25,1,Excellent,Hatchback,Gray,Automatic,Petrol,Tashkent,5950
+4yfmT,2026-12-30,Chevrolet,Malibu,2022,75400,2.4,1,Good,Sedan,Black,Automatic,Petrol,Tashkent,23000
+4yjQc,2026-12-30,Chevrolet,Malibu,2023,71000,2.0,1,Good,Sedan,Black,Automatic,Petrol,Tashkent,21900
+4yjSW,2026-12-30,Chevrolet,Spark,2018,193000,1.25,2,Good,Hatchback,White,Manual,Petrol,Tashkent,5500
+4yjUi,2026-12-30,Chevrolet,Lacetti / Gentra,2020,71000,1.5,1,Good,Sedan,White,Automatic,Petrol,Tashkent,9050
+4ykkq,2026-12-30,Chevrolet,Tracker,2025,18000,1.2,1,Excellent,Crossover,Black,Automatic,Petrol,Tashkent,14900
+4ykm6,2026-12-30,Chevrolet,Malibu,2020,81000,1.5,2,Excellent,Sedan,White,Automatic,Petrol,Tashkent,15300
+4ymHs,2026-12-30,Chevrolet,Cobalt,2023,89000,1.5,1,Excellent,Sedan,White,Automatic,Petrol,Tashkent,8800
+4yoE2,2026-12-30,Chevrolet,Cobalt,2023,24000,1.5,1,Excellent,Sedan,Blue,Automatic,Gas-Petrol,Tashkent,8900
+4yoFG,2026-12-30,Chevrolet,Spark,2015,194000,1.25,3,Excellent,Hatchback,Gray,Manual,Petrol,Tashkent,5400
+4yoMg,2026-12-30,Chevrolet,Spark,2014,133000,1.0,1,Excellent,Hatchback,White,Automatic,Petrol,Tashkent,5500
+4yoXB,2026-12-30,Chevrolet,Spark,2022,55000,1.25,,Excellent,Hatchback,White,Automatic,Petrol,Tashkent,10000
+4yoY6,2026-12-30,Chevrolet,Spark,2019,118000,1.25,1,Good,Hatchback,White,Automatic,Petrol,Tashkent,6600
+4yoZU,2026-12-30,Chevrolet,Malibu,2018,180000,2.4,2,Excellent,Sedan,Black,Automatic,Petrol,Tashkent,14500
+4yoZg,2026-12-30,Chevrolet,Tracker,2023,51000,1.2,1,Excellent,Crossover,Black,Automatic,Gas-Petrol,Tashkent,14800
+4yonf,2026-12-30,Chevrolet,Spark,2012,261000,1.0,3,Good,Hatchback,Light Blue,Manual,Gas-Petrol,Tashkent,4000
+4yotV,2026-12-30,Chevrolet,Nexia,2019,192000,1.6,2,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,6300
+4yovb,2026-12-30,Chevrolet,Spark,2019,210000,1.25,1,Excellent,Hatchback,White,Manual,Petrol,Tashkent,4750
+4yow9,2026-12-30,Chevrolet,Cobalt,2025,46000,1.5,1,Excellent,Sedan,White,Automatic,Gas-Petrol,Tashkent,10300
+4yowY,2026-12-30,Chevrolet,Cobalt,2022,44500,1.5,1,Good,Sedan,White,Automatic,Petrol,Tashkent,9200
+4yoy7,2026-12-30,Chevrolet,Cobalt,2023,62000,1.5,2,Excellent,Sedan,Blue,Automatic,Gas-Petrol,Tashkent,9000
+4yp0i,2026-12-30,Chevrolet,Spark,2015,152000,1.0,1,Good,Hatchback,Gray,Manual,Petrol,Tashkent,3200
+4ypab,2026-12-30,Chevrolet,Spark,2019,24000,1.25,1,Good,Hatchback,Asphalt,Automatic,Petrol,Tashkent,8300
+4ypba,2026-12-30,Chevrolet,Spark,2019,215000,1.25,1,Good,Hatchback,White,Manual,Gas-Petrol,Tashkent,4600
+4ypbo,2026-12-30,Chevrolet,Cobalt,2023,47000,1.5,1,Excellent,Sedan,Gray,Automatic,Petrol,Tashkent,9000
+4ypbq,2026-12-30,Chevrolet,Spark,2019,243000,1.25,1,Excellent,Hatchback,White,Manual,Petrol,Tashkent,4700
+4ypdA,2026-12-30,Chevrolet,Spark,2014,279000,1.25,1,Average,Hatchback,Silver,Manual,Petrol,Tashkent,3900
+4ypeW,2026-12-30,Chevrolet,Spark,2012,267000,1.0,2,Excellent,Hatchback,White,Manual,Petrol,Tashkent,3700
+4ypfj,2026-12-30,Chevrolet,Spark,2022,94500,1.25,1,Excellent,Hatchback,White,Automatic,Gas-Petrol,Tashkent,8300

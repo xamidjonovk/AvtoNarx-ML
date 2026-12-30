@@ -78,8 +78,8 @@ function Help({reference,coverage}){
   return <dialog ref={reference} onClick={e=>{if(e.target===reference.current)reference.current.close()}}>
     <article><div className="row"><h2>AvtoBaho qanday ishlaydi?</h2><button aria-label="Yopish" onClick={()=>reference.current.close()}><X/></button></div>
     <h3>Narxni hisoblash</h3><p>Marka, model va boshqa xususiyatlarni tanlang. Yurgan masofani kilometrda kiriting. “Narxni hisoblash” har safar tayyor XGBoost modelidan yangi prognoz oladi. Ro‘yxatda yo‘q modelni qo‘lda kiriting. Bunday baho faqat taxminiy bo‘ladi, nomdagi farqlarni model bilmaydi.</p>
-    <h3>Narx oralig‘i</h3><p>Prognoz AQSH dollaridagi e’lon narxini baholaydi. Validatsiya xatolaridan hisoblangan oraliq test e’lonlarining {coverage.toFixed(1)} foizini qamrab oldi. Haqiqiy savdo narxi farq qilishi mumkin.</p>
-    <h3>Bozor grafigi</h3><p>Nuqtalar tanlangan marka va model uchun treningdagi median narxlarni ko‘rsatadi. Grafikda kamida 5 ta e’lonli guruhlar berilgan. Masofa 25 000 km oralig‘ida guruhlanadi.</p>
+    <h3>Narx oralig‘i</h3><p>Prognoz AQSH dollaridagi e’lon narxini baholaydi. Asosiy modelda validatsiya xatolaridan hisoblangan oraliq test e’lonlarining {coverage.toFixed(1)} foizini qamrab oldi. Toshkentdagi yangi e’lonlarga moslangan baho uchun oraliq alohida hisoblanadi. U besh bo‘lakli tekshiruvdagi mutlaq logarifmik xatolarning 80-foizlik chegarasiga asoslanadi. Haqiqiy savdo narxi farq qilishi mumkin.</p>
+    <h3>Bozor grafigi</h3><p>Grafikda ko‘rsatilgan manba bo‘yicha guruh medianalari beriladi. Toshkentda yetarli ma’lumot bo‘lsa, yil, model, uzatma, kuzov, yoqilg‘i va motor hajmiga mos e’lonlar tanlanadi. Yurgan masofasi, holati, rangi va egalar soni yaqinroq mashinalarga ko‘proq vazn beriladi. Grafikda kamida 5 ta e’lonli guruhlar berilgan. Masofa 25 000 km oralig‘ida guruhlanadi.</p>
     <h3>Saqlash</h3><p>Oxirgi 30 ta hisob-kitob faqat shu brauzerda saqlanadi. “Tarix” bo‘limida ularni ochish va o‘chirish mumkin. Muqova rasmi bezak uchun.</p>
     </article>
   </dialog>
@@ -102,7 +102,7 @@ export default function App({options,original,initial}){
       const response=await fetch('/api/predict',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(car)});
       const result=await response.json();
       if(!response.ok)throw Error(typeof result.detail==='string'?result.detail:'Kiritilgan qiymatlarni tekshiring.');
-      setData(result);setVehicle(car); setStatus('XGBoost narxni hisobladi');
+      setData(result);setVehicle(car); setStatus('Narx hisoblandi');
       save([{time:Date.now(),car,result},...history].slice(0,30));
       if(window.innerWidth<900)output.current.scrollIntoView({behavior:'smooth',block:'start'});
     }catch(err){setError(err.message.includes(' ' )&&err.message.endsWith('.')?err.message:'Hisoblashda xatolik. Xizmatga ulanishni tekshiring.')}
@@ -120,7 +120,7 @@ export default function App({options,original,initial}){
       <div className="intro row"><div>
        <h1>{['Avtomobil narxini baholash','Model tahlili','Baholash tarixi'][tab]}</h1>
        <p>{['Avtomobil ma’lumotlarini kiriting va taxminiy bozor narxini bilib oling.','XGBoost prognozlarini OLX e’lonlaridagi narxlar bilan solishtiring.','Shu brauzerda saqlangan oxirgi 30 ta hisob-kitob.'][tab]}</p>
-      </div>{tab===0&&<span className="badge"><i/>XGBoost modeli faol</span>}</div>
+      </div>{tab===0&&<span className="badge"><i/>{data.market ? data.method : 'XGBoost modeli faol'}</span>}</div>
       {tab===0?<div className="workspace">
         <VehicleForm {...{car,setCar,options,busy,onSubmit:compute,reset,error}} dirty={Object.keys(car).some(k=>car[k]!==vehicle[k])}/>
         <div className="results" ref={output}>

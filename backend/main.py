@@ -1,19 +1,20 @@
 """Read-only local model service. No client inputs are persisted here."""
 
 import json
-from functools import lru_cache
 import unicodedata
+from functools import lru_cache
 
 import numpy as np
 import pandas as pd
-
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, ConfigDict, Field
 
-from .features import ART, CAT, DATA, TARGET, YEAR, interval, predict, load_models
+from .features import ART, CAT, DATA, TARGET, YEAR, interval, load_models, predict
+from .market import adjust, load_market
 
-app = FastAPI(title="AvtoBaho", version="1.0")
+app = FastAPI(title="AvtoBaho", version="1.1")
+market = load_market()
 cfg = json.loads((ART / "config.json").read_text())
 metrics = json.loads((ART / "metrics.json").read_text())
 model = load_models(ART, cfg)
@@ -48,6 +49,7 @@ def options():
         "categories": cfg["categories"],
         "year": YEAR,
         "coverage": metrics["coverage"],
+        "market_as_of": market[2]["as_of"],
     }
 
 
@@ -130,6 +132,10 @@ def estimate(vehicle: Vehicle):
     if vehicle.engine_l > df.engine_l.max() + 0.1:
         notes.append("Dvigatel hajmi treningdagi shu model namunalaridan kattaroq.")
     lo, hi = interval(value, cfg["calibration"])
+    updated = adjust(market, car, value)
+    if updated:
+        pool = market[1]
+        df = pool[pool.model == car["model"]]
     years = series(df, "year")
     bins = (df.mileage_km // 25000) * 25000
     mileage = series(df, bins)
@@ -142,6 +148,7 @@ def estimate(vehicle: Vehicle):
         "years": years,
         "mileage": mileage,
         "notes": notes,
+        **(updated or {}),
     }
 
 
@@ -154,6 +161,7 @@ def performance():
     )
     return {
         **metrics,
+        "market": market[2],
         "actual": preds[TARGET].tolist(),
         "predicted": preds.predicted_usd.round().astype(int).tolist(),
         "histogram": {

@@ -71,6 +71,7 @@ class ProjectTests(unittest.TestCase):
 
     def test_manual_entry_and_inference(self):
         from unittest.mock import patch
+
         from backend import main
 
         row = self.parts[0].query("model=='Malibu'").dropna().iloc[0]
@@ -92,6 +93,57 @@ class ProjectTests(unittest.TestCase):
         self.assertTrue(new["price"] > 0 and new["notes"] and new["low"] is None)
         self.assertEqual(new["n"], 0)
         self.assertEqual(new["method"], "XGBoost")
+
+    def test_market_split(self):
+        from backend.main import market
+        from train_market import PROFILE, keys, partition
+
+        _, rows, stats = market
+        self.assertTrue(rows.olx_id.is_unique)
+        self.assertFalse(rows.duplicated(PROFILE + [TARGET]).any())
+        historical = pd.concat(self.parts)
+        dev, test = partition(rows, historical)
+        self.assertLess(dev.listed.max(), test.listed.min())
+        self.assertFalse(keys(dev, PROFILE).isin(keys(test, PROFILE)).any())
+        for extra in [[TARGET], ["color", "transmission", "region"]]:
+            cols = PROFILE + extra
+            self.assertFalse(keys(test, cols).isin(keys(historical, cols)).any())
+        self.assertEqual(len(test), stats["updated"]["n"])
+        self.assertLess(stats["updated"]["mae"], stats["baseline"]["mae"])
+
+    def test_local_market_and_fallback(self):
+        car = {
+            "brand": "Chevrolet",
+            "model": "Malibu",
+            "year": 2022,
+            "mileage_km": 45000,
+            "fuel_type": "Petrol",
+            "engine_l": 2,
+            "transmission": "Automatic",
+            "body_type": "Sedan",
+            "color": "White",
+            "condition": "Excellent",
+            "region": "Tashkent",
+            "owners": 1,
+        }
+        result = estimate(Vehicle(**car))
+        self.assertEqual(result["market"]["count"], 12)
+        self.assertEqual(result["market"]["median"], 25150)
+        self.assertTrue(result["low"] < result["price"] < result["high"])
+        self.assertEqual(result["price"], 26018)
+        self.assertEqual(sum(x["n"] for x in result["years"]), result["n"])
+        for changes in (
+            {"region": "Bukhara"},
+            {"engine_l": 3.5},
+            {"condition": "Needs repair"},
+            {"mileage_km": 950000},
+        ):
+            other = car | changes
+            fallback = estimate(Vehicle(**other))
+            self.assertNotIn("market", fallback)
+            self.assertEqual(
+                fallback["price"], round(predict(model, cfg, pd.DataFrame([other]))[0])
+            )
 
     def test_diagnostics(self):
         self.assertEqual(

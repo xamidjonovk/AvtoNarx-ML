@@ -1,0 +1,94 @@
+{
+  "as_of": "2026-12-30",
+  "cutoff": "2026-12-28",
+  "total": 428,
+  "development": 274,
+  "weights": {
+    "Cobalt": [
+      0.0,
+      0.5,
+      0.5
+    ],
+    "Lacetti / Gentra": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "Malibu": [
+      0.5,
+      0.5,
+      0.0
+    ],
+    "Nexia": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "Tracker": [
+      0.0,
+      0.5,
+      0.5
+    ]
+  },
+  "categories": {
+    "model": [
+      "Cobalt",
+      "Damas",
+      "Lacetti / Gentra",
+      "Malibu",
+      "Nexia",
+      "Spark",
+      "Tracker"
+    ],
+    "condition": [
+      "Average",
+      "Excellent",
+      "Good"
+    ],
+    "color": [
+      "Asphalt",
+      "Black",
+      "Blue",
+      "Brown",
+      "Cherry",
+      "Gold",
+      "Gray",
+      "Light Blue",
+      "Silver",
+      "White"
+    ],
+    "transmission": [
+      "Automatic",
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gas-Petrol",
+      "Petrol"
+    ]
+  },
+  "q80": 0.12876347553786982,
+  "baseline": {
+    "mae": 1716.0011839881201,
+    "mape": 18.37212217838537,
+    "median_error": 1519.4426015200515,
+    "n": 94
+  },
+  "updated": {
+    "mae": 1402.6188036532703,
+    "mape": 15.567495443185056,
+    "median_error": 1150.5985151548794,
+    "n": 94
+  },
+  "matched_baseline": {
+    "mae": 1869.5046005787394,
+    "mape": 14.119785184511274,
+    "median_error": 1791.0228234859933,
+    "n": 41
+  },
+  "matched_updated": {
+    "mae": 1151.018167615913,
+    "mape": 7.68966535258859,
+    "median_error": 868.4899732998238,
+    "n": 41
+  }
+}

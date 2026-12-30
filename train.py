@@ -283,6 +283,9 @@ def main():
     dump("metrics.json", stats)
     print({k: stats[k] for k in ["test", "coverage", "baseline", "segments"]})
     offline_report(stats, detail)
+    from train_market import main as refresh_market
+
+    refresh_market()
 
 
 if __name__ == "__main__":
