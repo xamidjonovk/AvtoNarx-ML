@@ -19,6 +19,8 @@ const storage='avtobaho.history.v2';
 
 function VehicleForm({car,setCar,options,busy,onSubmit,reset,dirty,error}){
   const lists={...options.categories,model:options.models[car.brand],year:Array.from({length:options.year-1959},(_,i)=>options.year-i),owners:[1,2,3,4]};
+  const suggestion=options.configurations?.[car.brand+'|'+car.model]?.[car.year];
+  const canSuggest=suggestion&&Object.entries(suggestion).some(([k,v])=>car[k]!==v);
   function change(key,value){
     let next={...car,[key]:numKeys.includes(key)&&value!==''?Number(value):value};
     if(key==='brand') next.model=car.allow_unseen?'':options.models[value][0];
@@ -35,6 +37,10 @@ function VehicleForm({car,setCar,options,busy,onSubmit,reset,dirty,error}){
       onChange={e=>setCar({...car,allow_unseen:e.target.checked,
         brand:options.models[car.brand]?car.brand:'Chevrolet',
         model:e.target.checked?'':(options.models[car.brand]||options.models.Chevrolet)[0]})}/>Marka va modelni qo‘lda kiritish</label>
+    {canSuggest&&<button type="button" className="outline" disabled={busy}
+      onClick={()=>setCar({...car,...suggestion})}>
+      {terms[suggestion.fuel_type]}{suggestion.engine_l>0?' '+suggestion.engine_l+' L':''} · {terms[suggestion.transmission]} · {terms[suggestion.body_type]} tanlash
+    </button>}
     <fieldset disabled={busy}>
     {Object.entries(labels).map(([key,label])=>{
       const km=key==='mileage_km', engine=key==='engine_l';
@@ -79,7 +85,7 @@ function Help({reference,coverage}){
     <article><div className="row"><h2>AvtoBaho qanday ishlaydi?</h2><button aria-label="Yopish" onClick={()=>reference.current.close()}><X/></button></div>
     <h3>Narxni hisoblash</h3><p>Marka, model va boshqa xususiyatlarni tanlang. Yurgan masofani kilometrda kiriting. “Narxni hisoblash” har safar tayyor XGBoost modelidan yangi prognoz oladi. Ro‘yxatda yo‘q modelni qo‘lda kiriting. Bunday baho faqat taxminiy bo‘ladi, nomdagi farqlarni model bilmaydi.</p>
     <h3>Narx oralig‘i</h3><p>Prognoz AQSH dollaridagi e’lon narxini baholaydi. Asosiy modelda validatsiya xatolaridan hisoblangan oraliq test e’lonlarining {coverage.toFixed(1)} foizini qamrab oldi. Toshkentdagi yangi e’lonlarga moslangan baho uchun oraliq alohida hisoblanadi. U besh bo‘lakli tekshiruvdagi mutlaq logarifmik xatolarning 80-foizlik chegarasiga asoslanadi. Haqiqiy savdo narxi farq qilishi mumkin.</p>
-    <h3>Bozor grafigi</h3><p>Grafikda ko‘rsatilgan manba bo‘yicha guruh medianalari beriladi. Toshkentda yetarli ma’lumot bo‘lsa, yil, model, uzatma, kuzov, yoqilg‘i va motor hajmiga mos e’lonlar tanlanadi. Yurgan masofasi, holati, rangi va egalar soni yaqinroq mashinalarga ko‘proq vazn beriladi. Grafikda kamida 5 ta e’lonli guruhlar berilgan. Masofa 25 000 km oralig‘ida guruhlanadi.</p>
+    <h3>Bozor grafigi</h3><p>Grafikda ko‘rsatilgan manba bo‘yicha guruh medianalari beriladi. Toshkentda yetarli ma’lumot bo‘lsa, marka, model, uzatma, kuzov, yoqilg‘i va motor hajmiga mos e’lonlar tanlanadi. Ayrim modellar uchun qo‘shni ishlab chiqarish yillari ham kamroq vazn bilan hisobga olinadi. Tavsiya tugmasi tanlangan yil uchun ko‘p uchraydigan xususiyatlarni qo‘llaydi. Yurgan masofasi, holati, rangi va egalar soni yaqinroq mashinalarga ko‘proq vazn beriladi. Grafikda kamida 5 ta e’lonli guruhlar berilgan. Masofa 25 000 km oralig‘ida guruhlanadi.</p>
     <h3>Saqlash</h3><p>Oxirgi 30 ta hisob-kitob faqat shu brauzerda saqlanadi. “Tarix” bo‘limida ularni ochish va o‘chirish mumkin. Muqova rasmi bezak uchun.</p>
     </article>
   </dialog>

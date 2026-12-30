@@ -11,10 +11,12 @@ from fastapi.responses import FileResponse
 from pydantic import BaseModel, ConfigDict, Field
 
 from .features import ART, CAT, DATA, TARGET, YEAR, interval, load_models, predict
+from .fleet import estimate_fleet, load_fleet
 from .market import adjust, load_market
 
-app = FastAPI(title="AvtoBaho", version="1.1")
+app = FastAPI(title="AvtoBaho", version="1.2")
 market = load_market()
+fleet = load_fleet()
 cfg = json.loads((ART / "config.json").read_text())
 metrics = json.loads((ART / "metrics.json").read_text())
 model = load_models(ART, cfg)
@@ -42,6 +44,23 @@ class Vehicle(BaseModel):
     owners: int = Field(ge=1, le=4)
 
 
+@lru_cache(maxsize=1)
+def configurations():
+    fields = ["fuel_type", "engine_l", "body_type", "transmission"]
+    result = {}
+    for (brand, model_name), group in fleet[1].groupby(["brand", "model"]):
+        key = f"{brand}|{model_name}"
+        if key not in fleet[2]["weights"]:
+            continue
+        # Suggest only observed combinations. Never override the year or mileage.
+        result[key] = {}
+        for year, entries in group.groupby("year"):
+            common = entries.value_counts(fields)
+            if common.iloc[0] >= 3:
+                result[key][str(year)] = dict(zip(fields, common.index[0], strict=True))
+    return result
+
+
 @app.get("/api/options")
 def options():
     return {
@@ -50,6 +69,7 @@ def options():
         "year": YEAR,
         "coverage": metrics["coverage"],
         "market_as_of": market[2]["as_of"],
+        "configurations": configurations(),
     }
 
 
@@ -133,9 +153,16 @@ def estimate(vehicle: Vehicle):
         notes.append("Dvigatel hajmi treningdagi shu model namunalaridan kattaroq.")
     lo, hi = interval(value, cfg["calibration"])
     updated = adjust(market, car, value)
+    pool = market[1]
+    if not updated:
+        updated = estimate_fleet(fleet, car, value)
+        pool = fleet[1]
     if updated:
-        pool = market[1]
-        df = pool[pool.model == car["model"]]
+        df = pool[
+            (pool.brand == car["brand"])
+            & (pool.model == car["model"])
+            & (pool.region == car["region"])
+        ]
     years = series(df, "year")
     bins = (df.mileage_km // 25000) * 25000
     mileage = series(df, bins)
@@ -162,6 +189,7 @@ def performance():
     return {
         **metrics,
         "market": market[2],
+        "fleet": fleet[2],
         "actual": preds[TARGET].tolist(),
         "predicted": preds.predicted_usd.round().astype(int).tolist(),
         "histogram": {

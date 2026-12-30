@@ -43,7 +43,7 @@ export function Market({vehicle,data,ready}){
   return <section className="panel market">
     <div className="row"><h2><ChartSpline/>Bozor narxlari</h2>
     <div className="switch">{['Yil bo‘yicha','Masofa bo‘yicha'].map((s,i)=><button aria-pressed={byYear===(i===0)} key={s} onClick={()=>setYear(!i)}>{s}</button>)}</div></div>
-    {data.market&&<p><strong>{data.market.count} ta o‘xshash e’lonning vaznli medianasi · {money(data.market.median)}</strong></p>}
+    {data.market&&<p><strong>{data.market.count} ta o‘xshash e’lonning vaznli medianasi · {money(data.market.median)}</strong>{data.market.year_window?' · yil farqi ko‘pi bilan 1 yil':''}</p>}
     <p>{vehicle.brand} {vehicle.model} · {number(data.n)} ta e’lon · {data.market ? 'Toshkent, OLX · '+data.market.as_of : 'Asosiy trening to‘plami'}</p>
     {rows.length?<Plot ready={ready} traces={traces} layout={{
       hovermode:'closest',hoverdistance:40,
@@ -60,8 +60,15 @@ export function Analysis({ready}){
   if(!m)return <div role="status">{problem?'Natijalar yuklanmadi. Sahifani yangilang.':'Natijalar yuklanmoqda…'}</div>;
   const t=m.test;
   return <div className="analytics">
+    {m.fleet&&<section className="panel">
+      <h2>Yangi modellar · Toshkent · {m.fleet.as_of}</h2>
+      <p>OLX’dan yana {m.fleet.new} ta e’lon qo‘shildi. {m.fleet.updated.n} ta test e’lonida o‘rtacha mutlaq xato {money(m.fleet.baseline.mae)} dan {money(m.fleet.updated.mae)} ga, foiz xatosi {m.fleet.baseline.mape.toFixed(1)}% dan {m.fleet.updated.mape.toFixed(1)}% ga o‘zgardi.</p>
+      <p>{m.fleet.matched_updated.n} ta e’longa tuzatish qo‘llandi. Qolgan holatlarda asosiy baho saqlandi.</p>
+      <div className="scroll"><table><thead><tr><th>Marka va model</th><th>Test</th><th>Tuzatilgan</th><th>Avvalgi MAE</th><th>Yangi MAE</th></tr></thead>
+      <tbody>{Object.entries(m.fleet.holdout).map(([key,row])=><tr key={key}><td>{key.replace('|',' ')}</td><td>{row.updated.n}</td><td>{row.active}</td><td>{money(row.baseline.mae)}</td><td>{money(row.updated.mae)}</td></tr>)}</tbody></table></div>
+    </section>}
     {m.market&&<section className="panel">
-      <h2>Toshkent · OLX · {m.market.as_of}</h2>
+      <h2>Chevrolet · dastlabki sinov · {m.market.as_of}</h2>
       <p>{m.market.total} ta e’lon bilan yangilandi. {m.market.updated.n} ta alohida test e’lonida o‘rtacha mutlaq xato {money(m.market.baseline.mae)} dan {money(m.market.updated.mae)} ga, o‘rtacha foiz xatosi {m.market.baseline.mape.toFixed(1)}% dan {m.market.updated.mape.toFixed(1)}% ga o‘zgardi.</p>
       <p>Mahalliy baho {m.market.matched_updated.n} ta test e’lonida qo‘llandi. Qolganlarida asosiy model saqlandi. Quyidagi grafiklar asosiy modelga tegishli.</p>
     </section>}

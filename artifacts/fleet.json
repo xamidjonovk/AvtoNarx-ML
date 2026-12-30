@@ -1,0 +1,469 @@
+{
+  "as_of": "2026-12-30",
+  "new": 553,
+  "development": 416,
+  "categories": {
+    "brand": [
+      "BYD",
+      "Chevrolet",
+      "Daewoo",
+      "Hyundai",
+      "Kia"
+    ],
+    "model": [
+      "Captiva",
+      "Damas",
+      "Han",
+      "K5",
+      "Labo",
+      "Matiz",
+      "Nexia",
+      "Onix",
+      "Sonata",
+      "Song Plus DM-i Champion",
+      "Song Plus EV Champion",
+      "Spark",
+      "Sportage",
+      "Yuan Up"
+    ],
+    "condition": [
+      "Average",
+      "Excellent",
+      "Good"
+    ],
+    "color": [
+      "Asphalt",
+      "Beige",
+      "Black",
+      "Blue",
+      "Bronze",
+      "Brown",
+      "Chameleon",
+      "Cherry",
+      "Gray",
+      "Green",
+      "Light Blue",
+      "Matte",
+      "Olive",
+      "Red",
+      "Silver",
+      "White"
+    ],
+    "transmission": [
+      "Automatic",
+      "Manual"
+    ],
+    "fuel_type": [
+      "Electric",
+      "Gas-Petrol",
+      "Hybrid",
+      "Petrol"
+    ]
+  },
+  "weights": {
+    "BYD|Han": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "BYD|Song Plus DM-i Champion": [
+      0.0,
+      0.5,
+      0.5
+    ],
+    "BYD|Song Plus EV Champion": [
+      0.0,
+      0.5,
+      0.5
+    ],
+    "BYD|Yuan Up": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "Chevrolet|Captiva": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "Chevrolet|Onix": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "Kia|K5": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "Kia|Sportage": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "validation": {
+    "BYD|Han": {
+      "matched": 30,
+      "base_mae": 3202.46,
+      "candidate_mae": 2546.7
+    },
+    "BYD|Song Plus DM-i Champion": {
+      "matched": 25,
+      "base_mae": 1941.03,
+      "candidate_mae": 1525.59
+    },
+    "BYD|Song Plus EV Champion": {
+      "matched": 39,
+      "base_mae": 1497.48,
+      "candidate_mae": 1001.03
+    },
+    "BYD|Yuan Up": {
+      "matched": 17,
+      "base_mae": 1923.36,
+      "candidate_mae": 763.26
+    },
+    "Chevrolet|Captiva": {
+      "matched": 25,
+      "base_mae": 2913.7,
+      "candidate_mae": 1649.34
+    },
+    "Chevrolet|Damas": {
+      "matched": 4
+    },
+    "Chevrolet|Labo": {
+      "matched": 3
+    },
+    "Chevrolet|Matiz": {
+      "matched": 0
+    },
+    "Chevrolet|Onix": {
+      "matched": 19,
+      "base_mae": 2117.54,
+      "candidate_mae": 910.58
+    },
+    "Chevrolet|Spark": {
+      "matched": 5
+    },
+    "Daewoo|Matiz": {
+      "matched": 2
+    },
+    "Daewoo|Nexia": {
+      "matched": 0
+    },
+    "Hyundai|Sonata": {
+      "matched": 16,
+      "base_mae": 2953.1,
+      "candidate_mae": 2692.64
+    },
+    "Kia|K5": {
+      "matched": 37,
+      "base_mae": 2450.26,
+      "candidate_mae": 1957.21
+    },
+    "Kia|Sportage": {
+      "matched": 24,
+      "base_mae": 2690.46,
+      "candidate_mae": 2389.35
+    }
+  },
+  "q80": 0.1276562352378461,
+  "baseline": {
+    "mae": 2356.2392596253717,
+    "mape": 21.27451187249244,
+    "median_error": 1975.3222223443918,
+    "n": 109
+  },
+  "updated": {
+    "mae": 1621.8389590046402,
+    "mape": 16.761979295287947,
+    "median_error": 1200.0,
+    "n": 109
+  },
+  "matched_baseline": {
+    "mae": 2649.530761405795,
+    "mape": 15.892620345769734,
+    "median_error": 2252.3794220019627,
+    "n": 69
+  },
+  "matched_updated": {
+    "mae": 1489.3911560773934,
+    "mape": 8.764126854243786,
+    "median_error": 1025.1238909705098,
+    "n": 69
+  },
+  "holdout": {
+    "BYD|Han": {
+      "baseline": {
+        "mae": 4526.80677281043,
+        "mape": 16.00834076306055,
+        "median_error": 3423.8734051810316,
+        "n": 7
+      },
+      "updated": {
+        "mae": 3358.9185739157256,
+        "mape": 11.996903891854446,
+        "median_error": 2500.0,
+        "n": 7
+      },
+      "active": 4
+    },
+    "BYD|Song Plus DM-i Champion": {
+      "baseline": {
+        "mae": 1412.8149109219967,
+        "mape": 5.256353734439356,
+        "median_error": 1418.1622454605204,
+        "n": 4
+      },
+      "updated": {
+        "mae": 1052.887488290943,
+        "mape": 3.961875484077251,
+        "median_error": 1156.7726141659714,
+        "n": 4
+      },
+      "active": 4
+    },
+    "BYD|Song Plus EV Champion": {
+      "baseline": {
+        "mae": 1744.257685026458,
+        "mape": 7.5081956116003195,
+        "median_error": 1407.8357815082927,
+        "n": 11
+      },
+      "updated": {
+        "mae": 1189.5154153760982,
+        "mape": 5.100707832441677,
+        "median_error": 646.3494066170424,
+        "n": 11
+      },
+      "active": 11
+    },
+    "BYD|Yuan Up": {
+      "baseline": {
+        "mae": 2338.0570377018325,
+        "mape": 12.367911366154061,
+        "median_error": 2252.3794220019627,
+        "n": 21
+      },
+      "updated": {
+        "mae": 936.1870514635202,
+        "mape": 5.014439971907052,
+        "median_error": 589.8037894572662,
+        "n": 21
+      },
+      "active": 21
+    },
+    "Chevrolet|Captiva": {
+      "baseline": {
+        "mae": 3811.327462695255,
+        "mape": 34.853104666373305,
+        "median_error": 3751.909055085722,
+        "n": 11
+      },
+      "updated": {
+        "mae": 2067.900236778782,
+        "mape": 19.91098404858505,
+        "median_error": 2310.4360778484115,
+        "n": 11
+      },
+      "active": 8
+    },
+    "Chevrolet|Damas": {
+      "baseline": {
+        "mae": 2638.503838193902,
+        "mape": 92.5790820418913,
+        "median_error": 2638.503838193902,
+        "n": 1
+      },
+      "updated": {
+        "mae": 2638.503838193902,
+        "mape": 92.5790820418913,
+        "median_error": 2638.503838193902,
+        "n": 1
+      },
+      "active": 0
+    },
+    "Chevrolet|Labo": {
+      "baseline": {
+        "mae": 835.0789083823322,
+        "mape": 16.238683604981404,
+        "median_error": 639.8555978687145,
+        "n": 5
+      },
+      "updated": {
+        "mae": 835.0789083823322,
+        "mape": 16.238683604981404,
+        "median_error": 639.8555978687145,
+        "n": 5
+      },
+      "active": 0
+    },
+    "Chevrolet|Matiz": {
+      "baseline": {
+        "mae": 1329.5282883521654,
+        "mape": 57.54719735014845,
+        "median_error": 1304.6319221844992,
+        "n": 5
+      },
+      "updated": {
+        "mae": 1329.5282883521654,
+        "mape": 57.54719735014845,
+        "median_error": 1304.6319221844992,
+        "n": 5
+      },
+      "active": 0
+    },
+    "Chevrolet|Onix": {
+      "baseline": {
+        "mae": 2021.5090828235616,
+        "mape": 22.939553596509953,
+        "median_error": 956.268522350445,
+        "n": 9
+      },
+      "updated": {
+        "mae": 1511.0,
+        "mape": 16.683149970474677,
+        "median_error": 1200.0,
+        "n": 9
+      },
+      "active": 9
+    },
+    "Chevrolet|Spark": {
+      "baseline": {
+        "mae": 1060.3184129216763,
+        "mape": 21.478027674529926,
+        "median_error": 1098.4927713545467,
+        "n": 8
+      },
+      "updated": {
+        "mae": 1060.3184129216763,
+        "mape": 21.478027674529926,
+        "median_error": 1098.4927713545467,
+        "n": 8
+      },
+      "active": 0
+    },
+    "Daewoo|Matiz": {
+      "baseline": {
+        "mae": 1290.5214409055925,
+        "mape": 63.33336580172486,
+        "median_error": 1290.5214409055925,
+        "n": 2
+      },
+      "updated": {
+        "mae": 1290.5214409055925,
+        "mape": 63.33336580172486,
+        "median_error": 1290.5214409055925,
+        "n": 2
+      },
+      "active": 0
+    },
+    "Daewoo|Nexia": {
+      "baseline": {
+        "mae": 966.4789529652892,
+        "mape": 32.64982224173824,
+        "median_error": 1221.6749059434133,
+        "n": 5
+      },
+      "updated": {
+        "mae": 966.4789529652892,
+        "mape": 32.64982224173824,
+        "median_error": 1221.6749059434133,
+        "n": 5
+      },
+      "active": 0
+    },
+    "Hyundai|Sonata": {
+      "baseline": {
+        "mae": 1962.6947544501843,
+        "mape": 15.816704564965653,
+        "median_error": 2250.931773898177,
+        "n": 3
+      },
+      "updated": {
+        "mae": 1962.6947544501843,
+        "mape": 15.816704564965653,
+        "median_error": 2250.931773898177,
+        "n": 3
+      },
+      "active": 0
+    },
+    "Kia|K5": {
+      "baseline": {
+        "mae": 1619.1848884762735,
+        "mape": 7.0744050704601715,
+        "median_error": 1796.728630177784,
+        "n": 8
+      },
+      "updated": {
+        "mae": 1184.1752499036206,
+        "mape": 4.911261086706211,
+        "median_error": 1145.9840846684929,
+        "n": 8
+      },
+      "active": 5
+    },
+    "Kia|Sportage": {
+      "baseline": {
+        "mae": 4765.31866007522,
+        "mape": 25.154184935829015,
+        "median_error": 3976.677593506488,
+        "n": 9
+      },
+      "updated": {
+        "mae": 3916.3283635597086,
+        "mape": 20.74010675077934,
+        "median_error": 3931.4414569262917,
+        "n": 9
+      },
+      "active": 7
+    }
+  },
+  "candidate_weights": {
+    "BYD|Han": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "BYD|Song Plus DM-i Champion": [
+      0.0,
+      0.5,
+      0.5
+    ],
+    "BYD|Song Plus EV Champion": [
+      0.0,
+      0.5,
+      0.5
+    ],
+    "BYD|Yuan Up": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "Chevrolet|Captiva": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "Chevrolet|Onix": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "Hyundai|Sonata": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "Kia|K5": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "Kia|Sportage": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  }
+}

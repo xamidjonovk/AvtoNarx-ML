@@ -145,6 +145,70 @@ class ProjectTests(unittest.TestCase):
                 fallback["price"], round(predict(model, cfg, pd.DataFrame([other]))[0])
             )
 
+    def test_fleet_holdout(self):
+        from backend.main import fleet, market
+        from train_fleet import PROFILE, keys, split_fleet
+
+        _, rows, stats = fleet
+        self.assertTrue(rows.olx_id.is_unique)
+        self.assertFalse(rows.duplicated(PROFILE + [TARGET]).any())
+        self.assertTrue(
+            set(stats["weights"]).isdisjoint(
+                {"Chevrolet|" + k for k in market[2]["weights"]}
+            )
+        )
+        historical = pd.concat(self.parts)
+        dev, test = split_fleet(rows, historical)
+        self.assertEqual(len(test), stats["updated"]["n"])
+        self.assertFalse(keys(dev, PROFILE).isin(keys(test, PROFILE)).any())
+        for cols in [PROFILE + [TARGET], PROFILE + ["color", "transmission", "region"]]:
+            self.assertFalse(keys(test, cols).isin(keys(historical, cols)).any())
+        for key, part in test.groupby(["brand", "model"]):
+            before = dev[(dev.brand == key[0]) & (dev.model == key[1])]
+            if len(before):
+                self.assertLess(before.listed.max(), part.listed.min())
+        for name in stats["weights"]:
+            result = stats["holdout"][name]
+            self.assertGreaterEqual(result["active"], 3)
+            for metric in ["mape", "mae"]:
+                self.assertLess(result["updated"][metric], result["baseline"][metric])
+
+    def test_fleet_inference(self):
+        from backend.main import fleet, options
+
+        _, rows, stats = fleet
+        self.assertEqual(
+            options()["configurations"]["BYD|Yuan Up"]["2025"]["engine_l"], 0
+        )
+        for name in stats["weights"]:
+            brand, model_name = name.split("|")
+            part = rows[(rows.brand == brand) & (rows.model == model_name)]
+            with self.subTest(name=name):
+                for _, row in part.dropna().iterrows():
+                    car = row[FEATURES].to_dict()
+                    result = estimate(Vehicle(**car))
+                    if "market" in result:
+                        break
+                self.assertIn("market", result)
+                self.assertEqual(result["n"], len(part))
+                self.assertTrue(result["low"] < result["price"] < result["high"])
+                self.assertNotIn(
+                    "market", estimate(Vehicle(**(car | {"region": "Bukhara"})))
+                )
+        self.assertNotIn(
+            "market", estimate(Vehicle(**(car | {"brand": "Daewoo", "model": "Nexia"})))
+        )
+
+    def test_no_cross_brand_or_fuel_matches(self):
+        from backend.fleet import neighbors
+        from backend.main import fleet
+
+        pool = fleet[1].query("model=='Yuan Up'")
+        row = next(pool.itertuples())
+        self.assertIsNone(neighbors(row, pool.assign(brand="Kia")))
+        self.assertIsNone(neighbors(row, pool.assign(fuel_type="Hybrid")))
+        self.assertIsNone(neighbors(row, pool.assign(year=row.year - 1)))
+
     def test_diagnostics(self):
         self.assertEqual(
             metrics["named"]["n"] + metrics["unnamed"]["n"], metrics["test"]["n"]
